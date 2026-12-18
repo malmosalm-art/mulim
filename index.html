@@ -3,141 +3,188 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>مُلِمّ — صفحة المشروع</title>
-<meta name="claude:search" content="صفحة مشروع تخرج لمنصة مُلِمّ، منصة موحّدة لإدارة محتوى الاتصال المؤسسي الداخلي عبر الشاشات الرقمية والبوابة الداخلية. تعرض الصفحة العناصر الأحد عشر المطلوبة من فكرة وتحدٍّ واستراتيجية محتوى وسياسات ومؤشرات وهوية ونموذج أولي، ومعها محرّك كتابة عربي يحوّل الرسالة إلى صيغ الشاشات والبوابة. تصميم عربي من اليمين لليسار بخلفية عاجية وأشرطة داكنة ونقطة حمراء.">
+<title>مُلم — صفحة المشروع</title>
+<meta name="claude:search" content="صفحة مشروع تخرج لمنصة مُلم، منصة موحّدة لإدارة محتوى الاتصال المؤسسي الداخلي عبر الشاشات الرقمية والبوابة الداخلية. تعرض الصفحة العناصر الأحد عشر المطلوبة من فكرة وتحدٍّ واستراتيجية محتوى وسياسات ومؤشرات وهوية ونموذج أولي، ومعها محرّك كتابة عربي يحوّل الرسالة إلى صيغ الشاشات والبوابة، ومساعد يفحص الطلب، ومحادثة لكل طلب، وذاكرة للمحتوى المعتمد. تصميم عربي من اليمين لليسار بهوية مُلم: بنفسجي عميق ولافندر وأبيض دافئ.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&family=Amiri&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light;--night:#111113;--night2:#1c1c20;--ivory:#F2EEE6;--paper:#F7F4EE;--card:#FFFFFF;--ink:#17171A;--ink2:#45434A;--muted:#6E6A63;--line:#E2DCD1;--red:#F2552C;--red-ink:#B83A16;--soft:#FBE6DE;--f:"IBM Plex Sans Arabic","Noto Sans Arabic","Segoe UI",Tahoma,sans-serif}
+:root{color-scheme:light;
+/* هوية مُلم: البنفسجي العميق واللافندر واللافندر الفاتح والأبيض الدافئ */
+--violet:#3B2C6E;--lav:#A99AE6;--lav-l:#E7E2FF;--warm:#F8F6F2;
+--night:var(--violet);--night2:#2F235C;--ivory:var(--warm);--paper:var(--warm);--card:#FFFFFF;
+--ink:#211A38;--ink2:#4A4462;--muted:#6B6683;--line:#E3DEF0;
+--red:var(--lav);--red-ink:var(--violet);--soft:var(--lav-l);--deep:#8B7ACB;
+--on-dark:#D9D3F2;--on-dark2:#B9B1DE;--dline:#4C3D85;
+--f:"IBM Plex Sans Arabic","Noto Sans Arabic","Segoe UI",Tahoma,sans-serif}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.8 var(--f);overflow-x:clip;-webkit-font-smoothing:antialiased}
 h1,h2,h3,h4,p{margin:0}h2{font-size:clamp(28px,4vw,40px);line-height:1.2;font-weight:700}h3{font-size:19px;line-height:1.4;font-weight:600}
 .w{max-width:1180px;margin:0 auto;padding:0 20px}section{padding:72px 0;border-top:1px solid var(--line)}
-.dot{display:inline-block;width:.32em;height:.32em;border-radius:50%;background:var(--red);vertical-align:baseline;margin-inline-start:.06em}
+.mark{display:inline-block;vertical-align:middle}
+.ico{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.tile{display:inline-grid;place-items:center;width:46px;height:46px;border-radius:13px;background:var(--lav-l);color:var(--violet)}
+a{color:var(--violet)}
 .lead{font-size:18px;color:var(--ink2);max-width:760px;margin-top:14px}.k{color:var(--red-ink);font-weight:600}
 .tag{font-size:13px;color:var(--muted)}.sample{font-size:13px;color:var(--muted);margin-top:14px}
-table{width:100%;border-collapse:collapse;font-size:15px;background:var(--card)}th,td{padding:12px 14px;text-align:start;vertical-align:top;border-bottom:1px solid var(--line)}th{font-weight:600;background:#EFEAE1;font-size:14px}
+table{width:100%;border-collapse:collapse;font-size:15px;background:var(--card)}th,td{padding:12px 14px;text-align:start;vertical-align:top;border-bottom:1px solid var(--line)}th{font-weight:600;background:var(--lav-l);color:var(--violet);font-size:14px}
 .scroll{overflow-x:auto;border:1px solid var(--line);border-radius:14px}.scroll table{min-width:860px}
 html{scroll-padding-top:72px;scroll-behavior:smooth}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 @media(max-width:600px){section{padding:52px 0}table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 12px;padding-inline-start:8.5em}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-7.8em;color:var(--muted);font-size:12px}.stack td:empty{display:none}}
+
+.ponly{display:none}
+@media print{
+ @page{size:A4;margin:9mm 8mm 13mm}
+ html,body{-webkit-print-color-adjust:exact;print-color-adjust:exact;background:#fff}
+ body{zoom:.86}
+ .nav,.cta,.phone,.cap,video,audio,.qk,.ain,.ast,.btns,#go,#stop,.fl{display:none!important}
+ .ponly{display:block!important}
+ header.hero{break-after:page;padding:60px 0!important;min-height:1180px;display:grid;align-content:center}
+ .hero .w{width:100%;grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr)!important}
+ .scroll table{min-width:0!important;font-size:12.5px}
+ .scroll{overflow:visible!important}
+ .pcov img{width:100%;height:auto;max-width:250px;margin:0 auto;display:block;border-radius:22px;border:7px solid #251B4A}
+ .pq{display:flex;align-items:center;gap:12px;margin-top:16px;background:var(--night2);border-radius:14px;padding:10px 12px}
+ .pq .qr{width:84px;height:84px;background:#fff;border-radius:8px;padding:5px;flex:none}.pq p{font-size:12.5px;color:var(--on-dark)}.pq b{color:#fff;font-size:12px}
+ section{break-before:page;padding-top:24px!important}
+ #distinct{break-before:auto}
+ .files{break-before:auto}
+ .box,.cardx,.tk,.pane,.gb,.donts div,tr,figure,.sc169,.sc916,.portal,.info,.aud,.kp div,.sw div,.type,.lgl,.lgv,.pat,.crit div,.phase,.pol div,.team div,.chat,.oc,.asst,.extra>div,.fq,.dd div{break-inside:avoid}
+ h2,h3,.sh,.swh{break-after:avoid}
+ .vidp{width:100%;height:auto;max-width:260px;border-radius:14px;border:6px solid #251B4A}
+ .log{max-height:none!important;overflow:visible!important}
+ .scroll{overflow:visible!important}
+ a[href^="http"]{text-decoration:none}
+}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs><clipPath id="mcl"><path d="M656.0,168.0Q656.0,152.0 670.9,146.1L833.1,81.9Q848.0,76.0 848.0,92.0L848.0,352.0Q848.0,368.0 833.1,373.9L670.9,438.1Q656.0,444.0 656.0,428.0Z"/></clipPath><g id="lg-sym"><path d="M656.0,168.0Q656.0,152.0 670.9,146.1L833.1,81.9Q848.0,76.0 848.0,92.0L848.0,352.0Q848.0,368.0 833.1,373.9L670.9,438.1Q656.0,444.0 656.0,428.0Z" fill="#CDB8F0"/><path d="M701.0,242.0Q701.0,226.0 715.8,219.8L901.2,142.2Q916.0,136.0 916.0,152.0L916.0,326.0Q916.0,342.0 901.2,348.2L715.8,425.8Q701.0,432.0 701.0,416.0Z" fill="#BCAAEA"/><path d="M701.0,242.0Q701.0,226.0 715.8,219.8L901.2,142.2Q916.0,136.0 916.0,152.0L916.0,326.0Q916.0,342.0 901.2,348.2L715.8,425.8Q701.0,432.0 701.0,416.0Z" fill="#8B7ACB" clip-path="url(#mcl)"/></g><g id="lg-word"><path transform="scale(0.5)" d="M166,872C166,700 166,700 169,682C175,648 192,620 218,601C240,583 273,575 317,575C333,575 334,575 336,569C347,514 367,476 400,446C422,427 440,418 466,411C481,408 510,407 524,411C554,418 572,428 592,448C622,477 634,511 634,560C634,580 634,581 645,586C649,588 650,589 698,589C725,589 751,588 755,588C770,586 780,579 786,568C790,560 790,551 790,388C790,252 790,244 792,243C794,241 801,238 821,229C828,226 842,219 852,214C861,210 870,206 871,206C872,207 873,222 873,384C873,556 873,561 874,566C880,582 896,590 917,589C930,588 942,583 947,576C953,570 955,563 961,535C970,497 986,466 1009,444C1027,428 1044,418 1071,411C1082,408 1115,407 1126,410C1178,424 1212,453 1227,500C1233,518 1234,527 1234,553C1234,579 1233,586 1227,605C1219,628 1210,643 1195,659C1167,688 1131,703 1089,701C1057,699 1021,687 998,669C994,666 990,664 989,664C989,664 986,666 983,668C958,690 916,699 879,689C863,685 838,670 833,661C831,656 828,657 822,663C808,677 784,689 760,692C747,694 658,693 646,692C628,689 610,682 597,672C593,669 590,666 589,666C589,666 585,670 579,674C567,685 565,686 554,691C529,704 499,710 472,707C430,703 398,693 367,675L361,671L330,671C304,672 297,672 290,674C271,678 260,688 253,706L250,714L250,783C250,821 250,853 250,854C250,854 245,857 238,860C232,863 223,867 218,869C213,871 203,876 196,879C189,883 180,886 177,888C173,890 170,891 168,891L166,891L166,872ZM602,889C593,886 588,881 584,872C582,868 581,866 581,837C581,820 581,806 581,804C582,802 583,802 586,802L590,802L591,810C591,814 592,828 592,840C592,861 592,863 594,868C599,877 605,880 616,880C623,880 629,878 633,873C638,868 639,864 639,832C640,810 640,802 641,802C643,801 646,801 648,802C650,803 650,804 650,833C650,870 649,874 639,883C631,891 614,893 602,889ZM390,889C389,888 389,876 389,845L390,802L394,802C402,801 402,800 413,823C430,858 431,860 433,861C435,861 435,860 436,858C437,856 441,847 446,837C451,827 456,816 458,812C460,809 462,805 463,804C465,802 474,801 476,803C476,804 476,823 476,846C476,883 476,887 475,889C473,890 472,890 470,889L468,888L467,857C467,816 467,816 449,853C443,866 437,878 436,879C432,882 428,880 423,866C421,862 417,855 415,850C413,845 410,838 408,834C404,826 402,823 400,826C400,826 400,840 400,856C400,888 400,889 394,890C393,890 391,889 390,889ZM761,889C758,886 758,805 761,803C763,801 766,801 769,802C770,804 770,806 771,840C771,868 771,877 772,878C773,880 777,880 793,880L814,880L814,884C814,889 814,890 786,890C765,890 762,890 761,889ZM1051,889C1050,887 1051,804 1052,802C1054,801 1062,801 1064,802C1065,803 1068,808 1070,813C1073,818 1078,829 1082,838C1086,847 1090,855 1091,857C1092,860 1093,861 1095,861C1097,861 1100,857 1106,842C1113,827 1125,803 1126,803C1127,802 1130,802 1132,802C1140,801 1140,798 1139,846C1139,869 1139,889 1138,889C1138,891 1131,890 1130,889C1129,888 1129,877 1129,857C1129,827 1128,826 1126,826C1125,826 1124,828 1119,838C1109,860 1100,878 1099,879C1097,881 1092,880 1091,878C1089,877 1074,845 1070,835C1067,828 1065,826 1063,826C1061,826 1061,827 1061,857C1061,879 1061,887 1060,889C1058,890 1052,890 1051,889ZM922,888C921,888 921,869 921,845L921,803L923,802C927,800 931,801 931,804C933,809 932,887 931,888C930,889 923,889 922,888ZM514,610C521,608 533,602 538,598C542,595 548,586 550,579C553,571 553,552 550,543C544,526 530,511 513,506C502,502 482,503 470,506C444,515 425,537 415,571C410,588 410,588 418,592C431,599 455,607 471,609C476,610 481,611 482,611C487,612 507,611 514,610ZM1116,598C1140,592 1152,576 1151,554C1149,525 1126,504 1096,504C1067,504 1043,523 1034,552C1028,571 1027,573 1030,575C1036,582 1064,594 1082,597C1091,599 1109,599 1116,598ZM985,257C983,256 984,235 985,234C986,233 989,231 992,230C1002,226 1038,207 1048,201C1053,197 1060,193 1062,192C1069,188 1069,185 1060,181C1033,167 1030,128 1053,103C1072,82 1105,80 1122,100C1132,111 1136,132 1131,152C1125,172 1106,194 1075,215C1070,218 1015,247 1003,252C990,258 986,259 985,257ZM1093,166C1096,163 1104,151 1106,145C1110,131 1105,119 1094,114C1084,110 1073,116 1067,129C1060,142 1066,156 1082,164C1090,168 1090,169 1093,166Z" fill="currentColor" fill-rule="evenodd"/></g><symbol id="i-req" viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M12 11.5v6M9 14.5h6"/></symbol><symbol id="i-edit" viewBox="0 0 24 24"><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L8 18l-4 1 1-4z"/><path d="M14.5 5.5l3 3"/></symbol><symbol id="i-adapt" viewBox="0 0 24 24"><path d="M12 3.5 3 8.5l9 5 9-5z"/><path d="M3 13.5l9 5 9-5"/></symbol><symbol id="i-ok" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m8.5 12.3 2.4 2.4 4.6-5"/></symbol><symbol id="i-cal" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/></symbol><symbol id="i-kpi" viewBox="0 0 24 24"><path d="M6 20v-5M12 20V9M18 20V4"/></symbol><symbol id="i-chat" viewBox="0 0 24 24"><path d="M20.5 11.5a8 8 0 0 1-11.9 7l-4.6 1.2 1.2-4.4a8 8 0 1 1 15.3-3.8z"/><path d="M8.5 10.5h7M8.5 13.5h4.5"/></symbol><symbol id="i-mem" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="5" rx="1.5"/><path d="M5 9v9.5A1.5 1.5 0 0 0 6.5 20h11a1.5 1.5 0 0 0 1.5-1.5V9M10 13h4"/></symbol><symbol id="i-ai" viewBox="0 0 24 24"><path d="M12 3.5l1.7 4.3 4.3 1.7-4.3 1.7L12 15.5l-1.7-4.3L6 9.5l4.3-1.7z"/><path d="M18.5 15l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8z"/></symbol><symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="m20 20-4.2-4.2"/></symbol><symbol id="i-home" viewBox="0 0 24 24"><path d="M3.5 10.5 12 4l8.5 6.5V19a1.5 1.5 0 0 1-1.5 1.5h-4v-6h-6v6H5A1.5 1.5 0 0 1 3.5 19z"/></symbol><symbol id="i-bell" viewBox="0 0 24 24"><path d="M6 9.5a6 6 0 0 1 12 0c0 6 2.5 7.5 2.5 7.5h-17S6 15.5 6 9.5"/><path d="M10 20a2.2 2.2 0 0 0 4 0"/></symbol><symbol id="i-send" viewBox="0 0 24 24"><path d="M21 3 10 14M21 3l-7 18-4-7-7-4z"/></symbol></defs></svg>
 
 <!-- ============ شريط التنقل ============ -->
 <style>
-.nav{position:sticky;top:0;z-index:20;background:rgba(17,17,19,.96);color:var(--ivory);backdrop-filter:blur(6px)}
-.nav .w{display:flex;align-items:center;gap:18px;height:58px}
-.brand{font-weight:700;font-size:22px;color:var(--ivory);text-decoration:none;flex:none}
+.nav{position:sticky;top:0;z-index:20;background:rgba(59,44,110,.97);color:var(--ivory);backdrop-filter:blur(6px)}
+.nav .w{display:flex;align-items:center;gap:18px;height:60px}
+.brand{display:flex;align-items:center;flex:none;text-decoration:none}.brand .mark{height:38px;width:auto}
 .links{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;flex:1}.links::-webkit-scrollbar{display:none}
-.links a{flex:none;color:#cfc9bd;text-decoration:none;font-size:13.5px;padding:8px 10px;border-radius:8px}
-.links a:hover,.links a:focus-visible{background:#26262b;color:#fff;outline:none}
+.links a{flex:none;color:var(--on-dark);text-decoration:none;font-size:13.5px;padding:8px 10px;border-radius:8px}
+.links a:hover,.links a:focus-visible{background:var(--night2);color:#fff;outline:none}
 @media(max-width:900px){.nav{position:static}}
 </style>
 <nav class="nav" aria-label="أقسام الصفحة"><div class="w">
-<a class="brand" href="#top">مُلِمّ<span class="dot"></span></a>
+<a class="brand" href="#top" aria-label="مُلم: أعلى الصفحة"><svg class="mark" viewBox="60 20 880 440" role="img" aria-label="مُلم MULIM"><use href="#lg-sym"/><use href="#lg-word" style="color:#fff"/></svg></a>
 <div class="links">
-<a href="#distinct">التميز</a><a href="#s01">الفكرة</a><a href="#s02">الأهداف والفئات</a><a href="#s03">التحدي</a><a href="#s04">استراتيجية المحتوى</a><a href="#s05">خطة الإطلاق</a><a href="#s06">السياسات</a><a href="#s07">المؤشرات</a><a href="#s08">الهوية</a><a href="#s09">الذكاء الاصطناعي</a><a href="#tool">جرّب المحرّك</a><a href="#s10">آفاق التطوير</a><a href="#s11">النموذج الأولي</a><a href="#echo">صدى الفكرة</a><a href="#team">الفريق</a>
+<a href="#distinct">التميز</a><a href="#s01">الفكرة</a><a href="#s02">الأهداف والفئات</a><a href="#s03">التحدي</a><a href="#s04">استراتيجية المحتوى</a><a href="#s05">خطة الإطلاق</a><a href="#s06">السياسات</a><a href="#s07">المؤشرات</a><a href="#s08">الهوية</a><a href="#s09">الذكاء الاصطناعي</a><a href="#tool">جرّب المحرّك</a><a href="#assist">مساعد الطلب</a><a href="#s10">آفاق التطوير</a><a href="#s11">النموذج الأولي</a><a href="#echo">صدى الفكرة</a><a href="#team">الفريق</a>
 </div></div></nav>
 
 <!-- ============ الواجهة ============ -->
 <style>
-.hero{background:var(--night);color:var(--ivory);padding:64px 0 56px}
-.hero .w{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,.65fr);gap:48px;align-items:center}
-.eyebrow{color:#a9a397;font-size:14px}
-.word{font-size:clamp(76px,12vw,150px);font-weight:700;line-height:1;margin:14px 0 8px;letter-spacing:0}
-.amiri{font-family:Amiri,serif;font-size:21px;color:#cfc9bd}
-.hero h1{font-size:clamp(24px,3.2vw,34px);line-height:1.35;font-weight:600;margin-top:26px}
-.hero .one{font-size:17.5px;color:#d9d3c8;margin-top:14px;max-width:640px}
-.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:#2b2b31;border:1px solid #2b2b31;border-radius:14px;overflow:hidden;margin-top:34px}
+.hero{background:var(--violet);color:var(--ivory);padding:60px 0 56px;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:auto auto 0 0;width:min(620px,60%);height:380px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 360' preserveAspectRatio='xMidYMax slice'%3E%3Cpath d='M30 360V110Q30 70 70 70H210Q250 70 250 110V360Z' fill='%23CFC4F3' opacity='0.3'/%3E%3Cpath d='M140 360V82Q140 36 186 36H514Q560 36 560 82V360Z' fill='%23DCD3F7' opacity='0.33'/%3E%3Cpath d='M200 360C330 330 520 250 600 105V360Z' fill='%23A99AE6' opacity='0.33'/%3E%3Cpath d='M390 360C480 345 565 300 600 245V360Z' fill='%238B7ACB' opacity='0.28'/%3E%3C/svg%3E") no-repeat left bottom/contain;opacity:.55;pointer-events:none}
+.hero .w{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,.65fr);gap:48px;align-items:center;position:relative}
+.eyebrow{color:var(--on-dark2);font-size:14px}
+.word{margin:18px 0 6px}.word .mark{height:clamp(96px,14vw,150px);width:auto;margin-inline-start:-8px}
+.motto{font-size:clamp(20px,2.4vw,26px);font-weight:500;color:var(--lav)}
+.root{font-size:15px;color:var(--on-dark2);margin-top:4px}
+.hero h1{font-size:clamp(24px,3.2vw,34px);line-height:1.35;font-weight:600;margin-top:22px}
+.hero .one{font-size:17.5px;color:var(--on-dark);margin-top:14px;max-width:640px}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:var(--dline);border:1px solid var(--dline);border-radius:14px;overflow:hidden;margin-top:30px}
 .stats div{background:var(--night2);padding:16px}
 .stats b{display:block;font-size:clamp(24px,3vw,32px);line-height:1.1;font-weight:700;color:#fff}
-.stats span{font-size:13px;color:#b7b1a5;line-height:1.5;display:block;margin-top:6px}
-.phone{justify-self:center;width:min(300px,72vw);aspect-ratio:9/16;border-radius:26px;border:8px solid #2a2a2f;overflow:hidden;background:#000;box-shadow:0 30px 60px rgba(0,0,0,.45)}
+.stats span{font-size:13px;color:var(--on-dark2);line-height:1.5;display:block;margin-top:6px}
+.phone{justify-self:center;width:min(300px,72vw);aspect-ratio:9/16;border-radius:26px;border:8px solid #251B4A;overflow:hidden;background:#000;box-shadow:0 30px 60px rgba(20,12,50,.5)}
 .phone video{width:100%;height:100%;object-fit:cover;display:block}
-.cap{font-size:13px;color:#a9a397;text-align:center;margin-top:10px}
-.ok{margin-top:22px;font-size:15px;color:#fff;font-weight:500}.ok .dot{margin:0 0 0 6px}
+.cap{font-size:13px;color:var(--on-dark2);text-align:center;margin-top:10px}
+.ok{margin-top:20px;font-size:15px;color:#fff;font-weight:500;display:flex;gap:8px;align-items:center}.ok .ico{color:var(--lav)}
 .cta{display:inline-flex;gap:10px;margin-top:18px;flex-wrap:wrap}
 .cta a{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;text-decoration:none;font-weight:600;font-size:15px}
-.cta .p{background:var(--red);color:#fff}.cta .s{border:1px solid #4a4a52;color:var(--ivory)}
+.cta .p{background:var(--lav);color:var(--violet)}.cta .s{border:1px solid var(--lav);color:#fff}
+.cta a:focus-visible{outline:3px solid #fff;outline-offset:2px}
 @media(max-width:860px){.hero .w{grid-template-columns:1fr}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
 <header class="hero" id="top"><div class="w">
 <div>
 <p class="eyebrow">مشروع تخرج · زمالة الإعلام الرقمي 2026، النسخة الثانية</p>
-<div class="word">مُلِمّ<span class="dot"></span></div>
-<p class="amiri">لَمَّ الشَّعَثَ: جَمَعَ ما تَفَرَّقَ وأصلَحَه</p>
+<div class="word"><svg class="mark" viewBox="60 20 880 440" role="img" aria-label="مُلم MULIM"><use href="#lg-sym"/><use href="#lg-word" style="color:#fff"/></svg></div>
+<p class="motto">رسالة واحدة في كل مكان</p>
+<p class="root">من «لَمَّ الشَّعَثَ»: جَمَعَ ما تَفَرَّقَ وأصلَحَه</p>
 <h1>منصة ذكية موحّدة لإدارة محتوى الاتصال المؤسسي الداخلي</h1>
-<p class="one">طلبٌ واحد، ورسالةٌ واحدة، تصل إلى كل القنوات. تجمع مُلِمّ في مكان واحد استقبال الطلب والإنتاج والاعتماد والجدولة والنشر وقياس الأثر، ويكيّف فيها الذكاء الاصطناعي الرسالة لكل قناة، والمحرر هو من يعتمد.</p>
+<p class="one">طلبٌ واحد، ورسالةٌ واحدة، تصل إلى كل القنوات. تجمع مُلم في مكان واحد استقبال الطلب والإنتاج والاعتماد والجدولة والنشر وقياس الأثر، ويكيّف فيها الذكاء الاصطناعي الرسالة لكل قناة، والمحرر هو من يعتمد. ولكل طلب محادثته الموثقة، وكل رسالة معتمدة تُحفظ في ذاكرة المحتوى.</p>
 <div class="stats">
 <div><b>+3,000</b><span>منسوب يشاهدون محتوى الجامعة يوميًا</span></div>
 <div><b>+30</b><span>شاشة رقمية بأحجام واتجاهات مختلفة</span></div>
 <div><b>+24</b><span>طلب محتوى شهريًا يصل متفرقًا</span></div>
 <div><b>5 · 3 · 2</b><span>نسخ، وأيام، وجولات تعديل للرسالة الواحدة</span></div>
 </div>
-<p class="ok"><span class="dot"></span> التجربة معتمدة كتابيًا من عمادة شؤون الطلاب وإدارة الاتصال المؤسسي</p>
-<div class="cta"><a class="p" href="#s11">شاهد النموذج الأولي</a><a class="s" href="#s03">التحدي بالأدلة</a></div>
+<p class="ok"><svg class="ico" aria-hidden="true"><use href="#i-ok"/></svg>التجربة معتمدة كتابيًا من عمادة شؤون الطلاب وإدارة الاتصال المؤسسي</p>
+<div class="cta"><a class="p" href="#s11">شاهد النموذج الأولي</a><a class="s" href="#s03">التحدي بالأدلة</a><a class="s" href="#files">ملفات التسليم</a></div>
 </div>
 <div>
-<div class="phone"><video src="mulim_video.mp4" poster="mulim_poster.jpg" autoplay muted loop playsinline aria-label="فيديو تعريفي بمُلِمّ بالطباعة الحركية"></video></div>
-<p class="cap">الفيديو التعريفي · طباعة حركية · 15 ثانية</p>
+<div class="phone"><video src="mulim_video.mp4" poster="mulim_poster.jpg" autoplay muted loop playsinline aria-label="فيديو تعريفي بمُلم بالطباعة الحركية"></video></div>
+<div class="ponly pcov"><img src="mulim_poster.jpg" alt="لقطة من فيديو مُلم التعريفي" width="720" height="1280"><div class="pq"><svg class="qr" viewBox="0 0 31 31" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="رمز QR لرابط الموقع"><path fill="#3B2C6E" d="M1,1H2V2H1zM2,1H3V2H2zM3,1H4V2H3zM4,1H5V2H4zM5,1H6V2H5zM6,1H7V2H6zM7,1H8V2H7zM9,1H10V2H9zM11,1H12V2H11zM13,1H14V2H13zM15,1H16V2H15zM18,1H19V2H18zM19,1H20V2H19zM23,1H24V2H23zM24,1H25V2H24zM25,1H26V2H25zM26,1H27V2H26zM27,1H28V2H27zM28,1H29V2H28zM29,1H30V2H29zM1,2H2V3H1zM7,2H8V3H7zM11,2H12V3H11zM12,2H13V3H12zM13,2H14V3H13zM15,2H16V3H15zM17,2H18V3H17zM18,2H19V3H18zM19,2H20V3H19zM23,2H24V3H23zM29,2H30V3H29zM1,3H2V4H1zM3,3H4V4H3zM4,3H5V4H4zM5,3H6V4H5zM7,3H8V4H7zM9,3H10V4H9zM11,3H12V4H11zM13,3H14V4H13zM14,3H15V4H14zM16,3H17V4H16zM17,3H18V4H17zM18,3H19V4H18zM23,3H24V4H23zM25,3H26V4H25zM26,3H27V4H26zM27,3H28V4H27zM29,3H30V4H29zM1,4H2V5H1zM3,4H4V5H3zM4,4H5V5H4zM5,4H6V5H5zM7,4H8V5H7zM10,4H11V5H10zM11,4H12V5H11zM12,4H13V5H12zM14,4H15V5H14zM16,4H17V5H16zM18,4H19V5H18zM19,4H20V5H19zM20,4H21V5H20zM23,4H24V5H23zM25,4H26V5H25zM26,4H27V5H26zM27,4H28V5H27zM29,4H30V5H29zM1,5H2V6H1zM3,5H4V6H3zM4,5H5V6H4zM5,5H6V6H5zM7,5H8V6H7zM11,5H12V6H11zM12,5H13V6H12zM13,5H14V6H13zM15,5H16V6H15zM19,5H20V6H19zM21,5H22V6H21zM23,5H24V6H23zM25,5H26V6H25zM26,5H27V6H26zM27,5H28V6H27zM29,5H30V6H29zM1,6H2V7H1zM7,6H8V7H7zM9,6H10V7H9zM10,6H11V7H10zM12,6H13V7H12zM14,6H15V7H14zM15,6H16V7H15zM23,6H24V7H23zM29,6H30V7H29zM1,7H2V8H1zM2,7H3V8H2zM3,7H4V8H3zM4,7H5V8H4zM5,7H6V8H5zM6,7H7V8H6zM7,7H8V8H7zM9,7H10V8H9zM11,7H12V8H11zM13,7H14V8H13zM15,7H16V8H15zM17,7H18V8H17zM19,7H20V8H19zM21,7H22V8H21zM23,7H24V8H23zM24,7H25V8H24zM25,7H26V8H25zM26,7H27V8H26zM27,7H28V8H27zM28,7H29V8H28zM29,7H30V8H29zM10,8H11V9H10zM11,8H12V9H11zM13,8H14V9H13zM15,8H16V9H15zM17,8H18V9H17zM19,8H20V9H19zM21,8H22V9H21zM1,9H2V10H1zM3,9H4V10H3zM7,9H8V10H7zM8,9H9V10H8zM10,9H11V10H10zM12,9H13V10H12zM13,9H14V10H13zM14,9H15V10H14zM15,9H16V10H15zM17,9H18V10H17zM20,9H21V10H20zM24,9H25V10H24zM27,9H28V10H27zM29,9H30V10H29zM1,10H2V11H1zM2,10H3V11H2zM6,10H7V11H6zM9,10H10V11H9zM10,10H11V11H10zM11,10H12V11H11zM13,10H14V11H13zM14,10H15V11H14zM16,10H17V11H16zM17,10H18V11H17zM19,10H20V11H19zM20,10H21V11H20zM21,10H22V11H21zM23,10H24V11H23zM24,10H25V11H24zM28,10H29V11H28zM29,10H30V11H29zM2,11H3V12H2zM3,11H4V12H3zM5,11H6V12H5zM6,11H7V12H6zM7,11H8V12H7zM8,11H9V12H8zM13,11H14V12H13zM16,11H17V12H16zM18,11H19V12H18zM20,11H21V12H20zM21,11H22V12H21zM25,11H26V12H25zM26,11H27V12H26zM27,11H28V12H27zM29,11H30V12H29zM3,12H4V13H3zM5,12H6V13H5zM8,12H9V13H8zM10,12H11V13H10zM11,12H12V13H11zM12,12H13V13H12zM14,12H15V13H14zM17,12H18V13H17zM20,12H21V13H20zM22,12H23V13H22zM23,12H24V13H23zM24,12H25V13H24zM25,12H26V13H25zM26,12H27V13H26zM1,13H2V14H1zM2,13H3V14H2zM3,13H4V14H3zM4,13H5V14H4zM5,13H6V14H5zM7,13H8V14H7zM8,13H9V14H8zM9,13H10V14H9zM11,13H12V14H11zM12,13H13V14H12zM13,13H14V14H13zM14,13H15V14H14zM16,13H17V14H16zM20,13H21V14H20zM23,13H24V14H23zM24,13H25V14H24zM29,13H30V14H29zM1,14H2V15H1zM2,14H3V15H2zM6,14H7V15H6zM10,14H11V15H10zM12,14H13V15H12zM16,14H17V15H16zM17,14H18V15H17zM18,14H19V15H18zM20,14H21V15H20zM21,14H22V15H21zM22,14H23V15H22zM23,14H24V15H23zM24,14H25V15H24zM28,14H29V15H28zM29,14H30V15H29zM4,15H5V16H4zM5,15H6V16H5zM7,15H8V16H7zM9,15H10V16H9zM10,15H11V16H10zM11,15H12V16H11zM13,15H14V16H13zM14,15H15V16H14zM15,15H16V16H15zM16,15H17V16H16zM18,15H19V16H18zM19,15H20V16H19zM20,15H21V16H20zM22,15H23V16H22zM23,15H24V16H23zM24,15H25V16H24zM25,15H26V16H25zM29,15H30V16H29zM2,16H3V17H2zM3,16H4V17H3zM5,16H6V17H5zM8,16H9V17H8zM9,16H10V17H9zM11,16H12V17H11zM12,16H13V17H12zM15,16H16V17H15zM17,16H18V17H17zM22,16H23V17H22zM23,16H24V17H23zM24,16H25V17H24zM25,16H26V17H25zM1,17H2V18H1zM2,17H3V18H2zM3,17H4V18H3zM5,17H6V18H5zM7,17H8V18H7zM8,17H9V18H8zM9,17H10V18H9zM12,17H13V18H12zM14,17H15V18H14zM15,17H16V18H15zM17,17H18V18H17zM20,17H21V18H20zM21,17H22V18H21zM23,17H24V18H23zM24,17H25V18H24zM29,17H30V18H29zM2,18H3V19H2zM3,18H4V19H3zM5,18H6V19H5zM11,18H12V19H11zM13,18H14V19H13zM14,18H15V19H14zM15,18H16V19H15zM16,18H17V19H16zM17,18H18V19H17zM19,18H20V19H19zM20,18H21V19H20zM21,18H22V19H21zM23,18H24V19H23zM24,18H25V19H24zM27,18H28V19H27zM28,18H29V19H28zM29,18H30V19H29zM1,19H2V20H1zM2,19H3V20H2zM5,19H6V20H5zM7,19H8V20H7zM8,19H9V20H8zM10,19H11V20H10zM11,19H12V20H11zM16,19H17V20H16zM18,19H19V20H18zM20,19H21V20H20zM22,19H23V20H22zM23,19H24V20H23zM25,19H26V20H25zM26,19H27V20H26zM29,19H30V20H29zM3,20H4V21H3zM4,20H5V21H4zM5,20H6V21H5zM6,20H7V21H6zM10,20H11V21H10zM11,20H12V21H11zM14,20H15V21H14zM16,20H17V21H16zM17,20H18V21H17zM19,20H20V21H19zM21,20H22V21H21zM22,20H23V21H22zM1,21H2V22H1zM2,21H3V22H2zM3,21H4V22H3zM5,21H6V22H5zM7,21H8V22H7zM8,21H9V22H8zM9,21H10V22H9zM10,21H11V22H10zM11,21H12V22H11zM12,21H13V22H12zM13,21H14V22H13zM14,21H15V22H14zM17,21H18V22H17zM21,21H22V22H21zM22,21H23V22H22zM23,21H24V22H23zM24,21H25V22H24zM25,21H26V22H25zM26,21H27V22H26zM28,21H29V22H28zM9,22H10V23H9zM11,22H12V23H11zM12,22H13V23H12zM16,22H17V23H16zM21,22H22V23H21zM25,22H26V23H25zM26,22H27V23H26zM27,22H28V23H27zM29,22H30V23H29zM1,23H2V24H1zM2,23H3V24H2zM3,23H4V24H3zM4,23H5V24H4zM5,23H6V24H5zM6,23H7V24H6zM7,23H8V24H7zM9,23H10V24H9zM10,23H11V24H10zM12,23H13V24H12zM14,23H15V24H14zM15,23H16V24H15zM16,23H17V24H16zM19,23H20V24H19zM21,23H22V24H21zM23,23H24V24H23zM25,23H26V24H25zM29,23H30V24H29zM1,24H2V25H1zM7,24H8V25H7zM10,24H11V25H10zM13,24H14V25H13zM15,24H16V25H15zM16,24H17V25H16zM17,24H18V25H17zM21,24H22V25H21zM25,24H26V25H25zM29,24H30V25H29zM1,25H2V26H1zM3,25H4V26H3zM4,25H5V26H4zM5,25H6V26H5zM7,25H8V26H7zM11,25H12V26H11zM12,25H13V26H12zM14,25H15V26H14zM15,25H16V26H15zM17,25H18V26H17zM19,25H20V26H19zM20,25H21V26H20zM21,25H22V26H21zM22,25H23V26H22zM23,25H24V26H23zM24,25H25V26H24zM25,25H26V26H25zM26,25H27V26H26zM29,25H30V26H29zM1,26H2V27H1zM3,26H4V27H3zM4,26H5V27H4zM5,26H6V27H5zM7,26H8V27H7zM11,26H12V27H11zM13,26H14V27H13zM15,26H16V27H15zM16,26H17V27H16zM17,26H18V27H17zM18,26H19V27H18zM20,26H21V27H20zM22,26H23V27H22zM25,26H26V27H25zM26,26H27V27H26zM27,26H28V27H27zM29,26H30V27H29zM1,27H2V28H1zM3,27H4V28H3zM4,27H5V28H4zM5,27H6V28H5zM7,27H8V28H7zM9,27H10V28H9zM16,27H17V28H16zM22,27H23V28H22zM25,27H26V28H25zM28,27H29V28H28zM29,27H30V28H29zM1,28H2V29H1zM7,28H8V29H7zM12,28H13V29H12zM14,28H15V29H14zM15,28H16V29H15zM21,28H22V29H21zM22,28H23V29H22zM23,28H24V29H23zM24,28H25V29H24zM26,28H27V29H26zM1,29H2V30H1zM2,29H3V30H2zM3,29H4V30H3zM4,29H5V30H4zM5,29H6V30H5zM6,29H7V30H6zM7,29H8V30H7zM9,29H10V30H9zM11,29H12V30H11zM13,29H14V30H13zM14,29H15V30H14zM15,29H16V30H15zM17,29H18V30H17zM21,29H22V30H21zM22,29H23V30H22zM23,29H24V30H23zM26,29H27V30H26zM29,29H30V30H29z"  fill-opacity="1" fill-rule="nonzero" stroke="none"/></svg><p>الموقع والفيديو والتجربة الحية<br><b dir="ltr">malmosalm-art.github.io/mulim</b></p></div></div>
+<p class="cap">الفيديو التعريفي · طباعة حركية · 21 ثانية</p>
 </div>
 </div></header>
 
 <!-- ============ أبرز عناصر التميز ============ -->
 <style>
-.grid5{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;margin-top:30px}
+.grid6{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:30px}
 .cardx{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px}
-.cardx b{display:block;font-size:17px;line-height:1.45;margin-bottom:8px}
+.cardx .tile{margin-bottom:12px}
+.cardx b{display:block;font-size:17px;line-height:1.45;margin-bottom:6px}
 .cardx p{font-size:14.5px;color:var(--ink2);line-height:1.7}
-.cardx .n{color:var(--red);font-weight:700;font-size:15px;display:block;margin-bottom:8px}
-@media(max-width:1000px){.grid5{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.grid5{grid-template-columns:1fr}}
+.cardx .n{color:var(--violet);font-weight:600;font-size:13.5px;display:block;margin-bottom:4px}
+.cardx.new{border-color:var(--lav);box-shadow:inset 0 0 0 1px var(--lav)}
+@media(max-width:1000px){.grid6{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.grid6{grid-template-columns:1fr}}
 </style>
 <section id="distinct" style="border-top:0"><div class="w">
-<h2>ما الذي يميّز مُلِمّ؟</h2>
-<p class="lead">ليست أداة نشر إضافية، بل نقطة واحدة تمر بها الرسالة من الطلب حتى قياس أثرها.</p>
-<div class="grid5">
-<div class="cardx"><span class="n">رسالة واحدة ← صيغ متعددة</span><b>محرّك إعادة التوظيف</b><p>يكتب المحرر أصلًا واحدًا، ويقترح الذكاء الاصطناعي صيغة الشاشة الأفقية والعمودية والبوابة بنبرة الجهة نفسها.</p></div>
-<div class="cardx"><span class="n">دورة حياة كاملة</span><b>من الطلب إلى الأثر</b><p>استقبال، وتحرير، ومراجعة، واعتماد، وجدولة، ونشر، وقياس، في لوحة واحدة بدل البريد والواتساب والمكالمات.</p></div>
-<div class="cardx"><span class="n">قياس لا نشر فقط</span><b>الأثر قبل وبعد</b><p>زمن الرسالة، وعدد النسخ، وجولات التعديل، وتذكّر الجمهور، تُقاس من أول يوم.</p></div>
-<div class="cardx"><span class="n">ذكاء اصطناعي مسؤول</span><b>الإنسان يعتمد</b><p>لا يُنشر نص أو صورة أو صوت دون مراجعة بشرية، ويُفصح عن كل محتوى مولَّد أو معدَّل آليًا.</p></div>
-<div class="cardx"><span class="n">قابل للنقل</span><b>نموذج لأي جهة</b><p>المشكلة نفسها قائمة في جهات الفريق الثلاث: حكومية وخاصة وتعليمية. تبدأ مُلِمّ بجامعة، وتصلح لغيرها.</p></div>
+<h2>ما الذي يميّز مُلم؟</h2>
+<p class="lead">ليست أداة نشر إضافية، بل نقطة واحدة تمر بها الرسالة من الطلب حتى قياس أثرها، ويبقى نقاشها وأرشيفها داخلها.</p>
+<div class="grid6">
+<div class="cardx"><span class="tile"><svg class="ico" aria-hidden="true"><use href="#i-adapt"/></svg></span><span class="n">رسالة واحدة ← صيغ متعددة</span><b>محرّك إعادة التوظيف</b><p>يكتب المحرر أصلًا واحدًا، ويقترح الذكاء الاصطناعي صيغة الشاشة الأفقية والعمودية والبوابة بنبرة الجهة نفسها.</p></div>
+<div class="cardx new"><span class="tile"><svg class="ico" aria-hidden="true"><use href="#i-chat"/></svg></span><span class="n">بدل الواتساب والمكالمات</span><b>محادثة لكل طلب</b><p>نقاش الطلب وتعديلاته داخل الطلب نفسه، مع الإشعارات. كل قرار موثّق، ولا اعتماد خارج المنصة.</p></div>
+<div class="cardx new"><span class="tile"><svg class="ico" aria-hidden="true"><use href="#i-mem"/></svg></span><span class="n">لا نكتب ما كتبناه</span><b>ذاكرة المحتوى</b><p>كل رسالة معتمدة تُحفظ بصيغها الثلاث، وتُصنَّف بالجهة والمحور والموسم، فيُبحث فيها ويُعاد استخدامها.</p></div>
+<div class="cardx new"><span class="tile"><svg class="ico" aria-hidden="true"><use href="#i-ai"/></svg></span><span class="n">طلب مكتمل من أول مرة</span><b>مساعد الطلب</b><p>يفحص الطلب قبل إرساله: الموعد والمكان والفئة والرابط، ويجيب عن أسئلة الاستخدام. هدفه جولة تعديل أقل.</p></div>
+<div class="cardx"><span class="tile"><svg class="ico" aria-hidden="true"><use href="#i-kpi"/></svg></span><span class="n">قياس لا نشر فقط</span><b>الأثر قبل وبعد</b><p>زمن الرسالة، وعدد النسخ، وجولات التعديل، وتذكّر الجمهور، تُقاس من أول يوم.</p></div>
+<div class="cardx"><span class="tile"><svg class="ico" aria-hidden="true"><use href="#i-ok"/></svg></span><span class="n">ذكاء اصطناعي مسؤول</span><b>الإنسان يعتمد</b><p>لا يُنشر نص أو صورة أو صوت دون مراجعة بشرية، ويُفصح عن كل محتوى مولَّد أو معدَّل آليًا.</p></div>
 </div>
 </div></section>
 
 <!-- ============ قالب العناصر ============ -->
 <style>
-.sh{display:flex;gap:16px;align-items:baseline;flex-wrap:wrap}
-.num{font-size:15px;font-weight:700;color:var(--red-ink);border:1.5px solid var(--red);border-radius:999px;padding:2px 12px;flex:none}
+.sh{display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+.no{font-size:clamp(28px,4vw,40px);line-height:1.2;font-weight:700;color:var(--violet);padding-inline-end:16px;border-inline-end:3px solid var(--lav)}
+.proto .no{color:var(--lav);border-color:var(--lav)}
+.num{font-size:14px;font-weight:600;color:var(--violet);background:var(--lav-l);border-radius:999px;padding:3px 13px;flex:none}
 .two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:28px}
 .three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:28px}
 .four{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:28px}
 .box{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px}
 .box h3{margin-bottom:8px}.box p,.box li{font-size:15.5px;color:var(--ink2)}
 .box ul{margin:8px 0 0;padding-inline-start:20px}.box li{margin:4px 0}
-.dark{background:var(--night);color:var(--ivory);border-color:var(--night)}.dark p,.dark li{color:#d6d0c5}
-.big{font-size:34px;font-weight:700;line-height:1.1;display:block;margin-bottom:6px}
+.dark{background:var(--violet);color:var(--ivory);border-color:var(--violet)}.dark p,.dark li{color:var(--on-dark)}.dark h3{color:#fff}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.big{font-size:34px;font-weight:700;line-height:1.1;display:block;margin-bottom:6px;color:var(--violet)}
 @media(max-width:900px){.four{grid-template-columns:repeat(2,minmax(0,1fr))}.three{grid-template-columns:1fr}}
 @media(max-width:640px){.two,.four{grid-template-columns:1fr}}
 </style>
 
 <!-- ============ 01 الفكرة ============ -->
 <section id="s01"><div class="w">
-<div class="sh"><span class="num">العنصر 01</span><h2>فكرة المشروع ورسالته</h2></div>
-<p class="lead">مُلِمّ منصة واحدة تُنتج محتوى الاتصال الداخلي وتديره وتوزّعه، وتبدأ بقناتين: الشاشات الرقمية والبوابة الداخلية للموظفين.</p>
+<div class="sh"><span class="no" aria-label="العنصر 01">01</span><h2>فكرة المشروع ورسالته</h2></div>
+<p class="lead">مُلم منصة واحدة تُنتج محتوى الاتصال الداخلي وتديره وتوزّعه، وتبدأ بقناتين: الشاشات الرقمية والبوابة الداخلية للموظفين.</p>
 <div class="two">
-<div class="box"><h3>الفكرة: ماذا نقدّم؟</h3><p>منصة تستقبل طلب المحتوى من الجهة، وتحوّل الرسالة الواحدة بالذكاء الاصطناعي إلى الصيغة المناسبة لكل قناة، ثم تمرّ بالمراجعة والاعتماد والجدولة والنشر، وتقيس أثرها. كل ذلك في مكان واحد بدل أدوات منفصلة لكل قناة.</p></div>
+<div class="box"><h3>الفكرة: ماذا نقدّم؟</h3><p>منصة تستقبل طلب المحتوى من الجهة، وتحوّل الرسالة الواحدة بالذكاء الاصطناعي إلى الصيغة المناسبة لكل قناة، ثم تمرّ بالمراجعة والاعتماد والجدولة والنشر، وتقيس أثرها. ولكل طلب محادثة يدور فيها نقاشه، وكل رسالة معتمدة تُحفظ في ذاكرة المحتوى. كل ذلك في مكان واحد بدل أدوات منفصلة لكل قناة.</p></div>
 <div class="box dark"><h3>الرسالة: لماذا نوجد؟</h3><p>أن تتكلم المؤسسة مع منسوبيها بصوت واحد: رسالة متّسقة، تصل في وقتها، بأقل جهد مكرر، ويُعرف أثرها.</p></div>
 </div>
-<div class="box" style="margin-top:16px"><h3>لماذا «مُلِمّ»؟</h3><p>من الجذر (ل م م): «لَمَّ الشَّعَثَ» أي جمع ما تفرّق وأصلحه. وهذا بالضبط ما تفعله المنصة بمحتوى متفرّق بين القنوات. والنقطة الحمراء في الشعار هي الرسالة نفسها: تبدأ واحدة، وتصل واحدة.</p></div>
+<div class="box" style="margin-top:16px"><h3>لماذا «مُلم»؟</h3><p>من الجذر (ل م م): «لَمَّ الشَّعَثَ» أي جمع ما تفرّق وأصلحه. وهذا بالضبط ما تفعله المنصة بمحتوى متفرّق بين القنوات. والشعار شاشتان متداخلتان: تعدد قنوات النشر، وجمع المحتوى في منصة واحدة.</p></div>
 </div></section>
 
 <!-- ============ 02 الأهداف والفئات ============ -->
 <section id="s02"><div class="w">
-<div class="sh"><span class="num">العنصر 02</span><h2>أهداف المشروع وفئته المستهدفة</h2></div>
+<div class="sh"><span class="no" aria-label="العنصر 02">02</span><h2>أهداف المشروع وفئته المستهدفة</h2></div>
 <p class="lead">ثلاثة أهداف تُقاس في نهاية المرحلة التجريبية، وثلاث فئات محدّدة بالاسم والعدد.</p>
 <div class="three">
 <div class="box"><span class="big">3 أيام ← يوم</span><h3>تسريع الرسالة</h3><p>أن تُنشر 80% من الرسائل خلال يوم عمل واحد من استلام الطلب، بدل نحو 3 أيام اليوم.</p></div>
@@ -151,7 +198,7 @@ html{scroll-padding-top:72px;scroll-behavior:smooth}
 <div class="box"><h3>الجمهور</h3><p>أكثر من 3,000 منسوب: نحو 2,700 طالب وطالبة، و170 عضو هيئة تدريس، و150 موظفًا. يشاهدون الشاشات في المداخل والممرات وصالات الانتظار والسكن، ويتابع الموظفون البوابة الداخلية.</p></div>
 </div>
 <div class="two">
-<div class="box"><h3>يشمل النطاق</h3><ul><li>قناتين منفذتين: الشاشات الرقمية والبوابة الداخلية للموظفين.</li><li>طلبات عمادة شؤون الطلاب في المرحلة التجريبية، بموافقة مكتوبة من العمادة وإدارة الاتصال المؤسسي.</li><li>محرّك إعادة توظيف الرسالة، ولوحة المراجعة والاعتماد والجدولة.</li><li>دليل السياسات التحريرية ومؤشرات الأداء.</li></ul></div>
+<div class="box"><h3>يشمل النطاق</h3><ul><li>قناتين منفذتين: الشاشات الرقمية والبوابة الداخلية للموظفين.</li><li>طلبات عمادة شؤون الطلاب في المرحلة التجريبية، بموافقة مكتوبة من العمادة وإدارة الاتصال المؤسسي.</li><li>محرّك إعادة توظيف الرسالة، ولوحة المراجعة والاعتماد والجدولة.</li><li>مساعد الطلب، ومحادثة لكل طلب، وذاكرة للمحتوى المعتمد.</li><li>دليل السياسات التحريرية ومؤشرات الأداء.</li></ul></div>
 <div class="box"><h3>لا يشمل في هذه المرحلة</h3><ul><li>البريد الإلكتروني المؤسسي، فهو قناة ثالثة مؤجلة.</li><li>منصات التواصل الاجتماعي الخارجية والتسويق الخارجي.</li><li>أجهزة العرض نفسها وبنيتها التقنية، فهي من اختصاص الدعم التقني.</li></ul></div>
 </div>
 </div></section>
@@ -161,14 +208,14 @@ html{scroll-padding-top:72px;scroll-behavior:smooth}
 .crit .box b{display:block;color:var(--red-ink);font-size:14px;margin-bottom:4px}
 .flow{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin-top:28px;border:1px solid var(--line);border-radius:16px;overflow:hidden;background:var(--card)}
 .flow div{padding:22px;border-inline-start:1px solid var(--line)}.flow div:first-child{border-inline-start:0}
-.flow .c{background:var(--night);color:var(--ivory)}.flow .c p{color:#d6d0c5}
-.flow small{display:block;font-size:13px;color:var(--muted);margin-bottom:6px}.flow .c small{color:#a9a397}
+.flow .c{background:var(--night);color:var(--ivory)}.flow .c p{color:var(--on-dark)}
+.flow small{display:block;font-size:13px;color:var(--muted);margin-bottom:6px}.flow .c small{color:var(--on-dark2)}
 .flow p{font-size:15px;color:var(--ink2)}
 @media(max-width:820px){.flow{grid-template-columns:1fr}.flow div{border-inline-start:0;border-top:1px solid var(--line)}.flow div:first-child{border-top:0}}
 .vs td:nth-child(3){color:var(--ink);font-weight:500}
 </style>
 <section id="s03"><div class="w">
-<div class="sh"><span class="num">العنصر 03</span><h2>التحدي الذي يعالجه المشروع، وعناصر تميّزه</h2></div>
+<div class="sh"><span class="no" aria-label="العنصر 03">03</span><h2>التحدي الذي يعالجه المشروع، وعناصر تميّزه</h2></div>
 <p class="lead">محتوى الاتصال الداخلي متفرّق بين قنوات تُدار كلٌّ منها بأداة، ويُنتج يدويًا ومكررًا لكل قناة. النتيجة: رسائل متضاربة، ونشر متأخر، وأثر لا يُقاس.</p>
 <h3 style="margin-top:34px">اختبار جدارة التحدي بمعايير الدليل الأربعة</h3>
 <div class="four crit" style="margin-top:14px">
@@ -183,22 +230,33 @@ html{scroll-padding-top:72px;scroll-behavior:smooth}
 <div class="c"><small>2 · المشكلة المركزية</small><p>غياب منصة واحدة تدير دورة حياة المحتوى الداخلي: طلب ← تحرير ← اعتماد ← جدولة ← نشر ← قياس، عبر أكثر من قناة.</p></div>
 <div><small>3 · الأسباب العميقة</small><p>كل قناة نشأت بأداة مستقلة بلا تكامل. الإنتاج يدوي بالكامل بلا أتمتة. ولا توجد مؤشرات موحّدة تقارن أثر القنوات، فالقرار لا يُبنى على بيانات.</p></div>
 </div>
-<p class="lead" style="margin-top:18px"><span class="k">الفجوة:</span> أدوات الشاشات تعرض المحتوى، وأدوات البوابة تنشره، لكن لا شيء يربط الطلب بالرسالة بالقناة بالأثر. هذه المساحة هي ما تملؤه مُلِمّ.</p>
-<h3 style="margin-top:34px">عناصر التميّز: اليوم ومع مُلِمّ</h3>
-<div class="scroll" style="margin-top:14px"><table class="vs">
-<thead><tr><th>الجانب</th><th>اليوم</th><th>مع مُلِمّ</th></tr></thead>
+<p class="lead" style="margin-top:18px"><span class="k">الفجوة:</span> توجد منصات عالمية تجمع قنوات الاتصال الداخلي، لكنها مصممة للمؤسسات الكبرى وتُسعَّر بعرض سعر مخصص. ولم نجد منصة <b>عربية أولًا</b>: تكتب بالفصحى وبنبرة الجهة، وتبقي بياناتها داخل المملكة، وتناسب تكلفة جامعة أو جهة متوسطة. هذه المساحة هي ما تملؤه مُلم.</p>
+<h3 style="margin-top:34px">مُلم والبدائل الموجودة</h3>
+<div class="scroll" style="margin-top:14px"><table class="stack">
+<thead><tr><th>البديل</th><th>ما يقدّمه</th><th>ما ينقص جهة مثل جهتنا</th></tr></thead>
 <tbody>
-<tr><td>استقبال الطلب</td><td>بريد وواتساب ومكالمات، بلا سجل واحد</td><td>نموذج طلب واحد بحقول إلزامية وحالة يتابعها الطالب</td></tr>
+<tr><td><b>برامج إدارة الشاشات</b></td><td>تعرض المحتوى وتجدوله على الشاشات</td><td>لا استقبال للطلبات، ولا اعتماد، ولا ربط بالبوابة، ولا قياس للأثر</td></tr>
+<tr><td><b>البوابة الداخلية والبريد</b></td><td>تنشر الخبر للموظفين</td><td>منفصلة عن الشاشات، وكل رسالة تُكتب لها من جديد</td></tr>
+<tr><td><b>منصات الاتصال الداخلي العالمية</b> (مثل Poppulo)</td><td>تجمع البريد والجوال وشاشات بيئة العمل ومنصة Microsoft 365</td><td>مصممة للمؤسسات الكبرى، وتُسعَّر بعرض سعر مخصص</td></tr>
+<tr><td><b>مُلم</b></td><td>طلب واحد يفحصه مساعد، ومحادثة موثّقة لكل طلب، ومحرّك كتابة عربي يكيّف الرسالة لكل قناة، واعتماد، وجدولة، وقياس، وذاكرة للمحتوى المعتمد</td><td>تبدأ بقناتين وجهة واحدة، وتتوسع بعد التقييم</td></tr>
+</tbody></table></div>
+<p class="sample">المصدر: <a href="https://www.poppulo.com/employee-experience-platform/employee-communications">موقع Poppulo</a> · <a href="https://www.poppulo.com/employee-communications/workplace-digital-signage">صفحة الشاشات والأسعار</a></p>
+<h3 style="margin-top:34px">عناصر التميّز: اليوم ومع مُلم</h3>
+<div class="scroll" style="margin-top:14px"><table class="vs">
+<thead><tr><th>الجانب</th><th>اليوم</th><th>مع مُلم</th></tr></thead>
+<tbody>
+<tr><td>استقبال الطلب</td><td>بريد وواتساب ومكالمات، بلا سجل واحد</td><td>نموذج طلب واحد يفحصه مساعد الطلب قبل الإرسال، وحالة يتابعها الطالب</td></tr>
 <tr><td>إنتاج الرسالة</td><td>نحو 5 نسخ يدوية لكل قناة ومقاس</td><td>أصل واحد، وصيغ مقترحة آليًا لكل قناة يراجعها المحرر</td></tr>
-<tr><td>المراجعة والاعتماد</td><td>جولتا تعديل في المحادثات</td><td>مسار اعتماد واحد بتعليقات على النسخة نفسها</td></tr>
+<tr><td>المراجعة والاعتماد</td><td>جولتا تعديل في محادثات الواتساب، بلا توثيق</td><td>محادثة داخل الطلب نفسه، ومسار اعتماد واحد بتعليقات على النسخة نفسها</td></tr>
 <tr><td>الجدولة والنشر</td><td>يدويًا لكل شاشة، ويتوقف إذا تعطّل نظام الجدولة</td><td>تقويم نشر موحّد للقناتين</td></tr>
 <tr><td>قياس الأثر</td><td>لا يوجد</td><td>لوحة مؤشرات: الزمن، والنسخ، والالتزام، وتذكّر الجمهور</td></tr>
+<tr><td>الأرشيف وإعادة الاستخدام</td><td>الرسائل السابقة متفرقة في المحادثات والبريد، وتُكتب كل فصل من جديد</td><td>ذاكرة محتوى مصنّفة يُبحث فيها، وتُستأنف منها الرسالة المعتمدة بصيغها</td></tr>
 </tbody></table></div>
 </div></section>
 
 <!-- ============ 04 استراتيجية المحتوى ============ -->
 <section id="s04"><div class="w">
-<div class="sh"><span class="num">العنصر 04</span><h2>استراتيجية المحتوى</h2></div>
+<div class="sh"><span class="no" aria-label="العنصر 04">04</span><h2>استراتيجية المحتوى</h2></div>
 <p class="lead">ماذا ننشر، ولمن، وأين، وبأي أسلوب، وكم مرة: أربعة محاور ثابتة، وقاعدة كتابة لكل قناة.</p>
 <div class="scroll" style="margin-top:28px"><table class="stack">
 <thead><tr><th>المحور</th><th>الهدف</th><th>الجمهور</th><th>القناة والصيغة</th><th>التكرار</th><th>الرسالة الرئيسية</th></tr></thead>
@@ -227,7 +285,7 @@ html{scroll-padding-top:72px;scroll-behavior:smooth}
 .plan td:first-child{white-space:nowrap;font-weight:600}
 </style>
 <section id="s05"><div class="w">
-<div class="sh"><span class="num">العنصر 05</span><h2>خطة ومحتوى الإطلاق</h2></div>
+<div class="sh"><span class="no" aria-label="العنصر 05">05</span><h2>خطة ومحتوى الإطلاق</h2></div>
 <p class="lead">إطلاق تجريبي محدود مع عمادة شؤون الطلاب على القناتين، يُقاس ثم يتوسع. وافقت العمادة وإدارة الاتصال المؤسسي كتابيًا على التجربة.</p>
 <div class="phases">
 <div class="phase on"><div class="bar"></div><small>الأسبوعان 1–2</small><b>التهيئة</b><p>بناء القوالب، وتدريب المشغّلين الثلاثة، وتوحيد نموذج الطلب، وقياس خط الأساس.</p></div>
@@ -240,16 +298,16 @@ html{scroll-padding-top:72px;scroll-behavior:smooth}
 <div class="scroll" style="margin-top:12px"><table class="plan">
 <thead><tr><th>اليوم</th><th>المنصة</th><th>نوع المحتوى</th><th>العنوان</th><th>الهدف</th><th>الصيغة</th><th>الرسالة الرئيسية</th><th>أداة الإنتاج</th></tr></thead>
 <tbody>
-<tr><td>أحد · أ1</td><td>الشاشات والبوابة</td><td>تعريفي</td><td>مُلِمّ: رسالة واحدة في كل مكان</td><td>التعريف بالمنصة</td><td>فيديو طباعة حركية 15 ث + خبر</td><td>رسائل الجامعة من مصدر واحد</td><td>After Effects، ومساعد كتابة</td></tr>
-<tr><td>اثنين · أ1</td><td>البوابة</td><td>دليل استخدام</td><td>أرسل طلبك في 3 خطوات</td><td>نقل الطلبات إلى القناة الجديدة</td><td>إنفوجرافيك + نموذج طلب</td><td>الطلب يبدأ من مُلِمّ</td><td>Illustrator</td></tr>
+<tr><td>أحد · أ1</td><td>الشاشات والبوابة</td><td>تعريفي</td><td>مُلم: رسالة واحدة في كل مكان</td><td>التعريف بالمنصة</td><td>فيديو طباعة حركية 21 ث + خبر</td><td>رسائل الجامعة من مصدر واحد</td><td>After Effects، ومساعد كتابة</td></tr>
+<tr><td>اثنين · أ1</td><td>البوابة</td><td>دليل استخدام</td><td>أرسل طلبك في 3 خطوات</td><td>نقل الطلبات والنقاش إلى المنصة</td><td>إنفوجرافيك + نموذج طلب</td><td>الطلب ونقاشه يبدآن من مُلم</td><td>Illustrator، ومساعد الطلب</td></tr>
 <tr><td>ثلاثاء · أ1</td><td>الشاشات</td><td>تذكير بموعد</td><td>التسجيل المبكر يبدأ الأحد</td><td>الالتزام بالموعد</td><td>شريحة 16:9 و9:16</td><td>لا تفوّت الموعد</td><td>محرّك التكييف</td></tr>
 <tr><td>أربعاء · أ1</td><td>البوابة</td><td>خدمة وإرشاد</td><td>حدّث بياناتك في دقيقتين</td><td>إنجاز الإجراء</td><td>بطاقة خطوات</td><td>خطوة واحدة توفّر عليك</td><td>مساعد كتابة</td></tr>
-<tr><td>خميس · أ1</td><td>البوابة</td><td>صوتي</td><td>موجز مُلِمّ الأسبوعي</td><td>تلخيص الأسبوع</td><td>مقطع صوتي 45 ث</td><td>أهم ما يهمك في دقيقة</td><td>تحويل النص إلى صوت، ومراجعة</td></tr>
+<tr><td>خميس · أ1</td><td>البوابة</td><td>صوتي</td><td>موجز مُلم الأسبوعي</td><td>تلخيص الأسبوع</td><td>مقطع صوتي 45 ث</td><td>أهم ما يهمك في دقيقة</td><td>تحويل النص إلى صوت، ومراجعة</td></tr>
 <tr><td>أحد · أ2</td><td>الشاشات</td><td>فعالية</td><td>معرض الأندية الطلابية الثلاثاء</td><td>رفع الحضور</td><td>شريحة بعدّ تنازلي</td><td>مكانك محجوز</td><td>محرّك التكييف</td></tr>
 <tr><td>اثنين · أ2</td><td>الشاشات والبوابة</td><td>إنجاز</td><td>طلابنا في المعرض: الأرقام</td><td>الاعتزاز بالانتماء</td><td>إنفوجرافيك أرقام</td><td>جامعتك تُنجز</td><td>Illustrator</td></tr>
 <tr><td>ثلاثاء · أ2</td><td>الشاشات</td><td>توعوي</td><td>سلامتك أولًا: مخارج الطوارئ</td><td>التوعية</td><td>شريحة 9:16</td><td>اعرف مخرجك</td><td>قالب جاهز</td></tr>
 <tr><td>أربعاء · أ2</td><td>البوابة</td><td>استبيان نبض</td><td>هل وصلتك رسالة الأسبوع؟</td><td>قياس التذكّر</td><td>3 أسئلة</td><td>صوتك يحسّن رسائلنا</td><td>Google Forms</td></tr>
-<tr><td>خميس · أ2</td><td>البوابة والشاشات</td><td>صوتي وتقرير</td><td>أسبوعان مع مُلِمّ</td><td>إعلان نتائج التجربة</td><td>صوت + إنفوجرافيك</td><td>ما قسناه وما سنحسّنه</td><td>لوحة المؤشرات</td></tr>
+<tr><td>خميس · أ2</td><td>البوابة والشاشات</td><td>صوتي وتقرير</td><td>أسبوعان مع مُلم</td><td>إعلان نتائج التجربة</td><td>صوت + إنفوجرافيك</td><td>ما قسناه وما سنحسّنه</td><td>لوحة المؤشرات</td></tr>
 </tbody></table></div>
 </div></section>
 
@@ -257,15 +315,15 @@ html{scroll-padding-top:72px;scroll-behavior:smooth}
 <style>
 .steps{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px;align-items:center}
 .steps span{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-size:14.5px;font-weight:500}
-.steps i{font-style:normal;color:var(--red)}
+.steps i{font-style:normal;color:var(--deep)}
 .pol{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:26px}
 .pol div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}
 .pol b{display:block;font-size:16px;margin-bottom:4px}.pol p{font-size:14.5px;color:var(--ink2);line-height:1.7}
 @media(max-width:900px){.pol{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.pol{grid-template-columns:1fr}}
 </style>
 <section id="s06"><div class="w">
-<div class="sh"><span class="num">العنصر 06</span><h2>دليل السياسات التحريرية والتشريعات المنظمة للنشر</h2></div>
-<p class="lead">لا تُنشر رسالة قبل اعتماد الجهة المسؤولة عنها. كل رسالة تمر بالمسار نفسه:</p>
+<div class="sh"><span class="no" aria-label="العنصر 06">06</span><h2>دليل السياسات التحريرية والتشريعات المنظمة للنشر</h2></div>
+<p class="lead">لا تُنشر رسالة قبل اعتماد الجهة المسؤولة عنها، ولا يُعتمد طلب أو تعديل خارج المنصة: كل نقاش يدور في محادثة الطلب نفسه. وكل رسالة تمر بالمسار نفسه:</p>
 <div class="steps"><span>طلب من الجهة</span><i>←</i><span>تحرير الأصل</span><i>←</i><span>تكييف آلي للقنوات</span><i>←</i><span>تدقيق لغوي وتحقق</span><i>←</i><span>اعتماد الجهة</span><i>←</i><span>جدولة ونشر</span><i>←</i><span>قياس</span></div>
 <div class="pol">
 <div><b>أسلوب النشر</b><p>رسمي ودود، جمل قصيرة، الخبر أولًا ثم التفاصيل. لا مبالغة ولا وعود لا تملكها الجهة.</p></div>
@@ -282,18 +340,19 @@ html{scroll-padding-top:72px;scroll-behavior:smooth}
 <div class="scroll" style="margin-top:14px"><table class="stack">
 <thead><tr><th>المرجع</th><th>ما يعنيه للمنصة</th></tr></thead>
 <tbody>
-<tr><td><b>نظام حماية البيانات الشخصية</b></td><td>لا بيانات شخصية في المحتوى العام، وجمع الحد الأدنى في نموذج الطلب، وحفظ السجلات بصلاحيات محددة.</td></tr>
+<tr><td><b>نظام حماية البيانات الشخصية</b></td><td>لا بيانات شخصية في المحتوى العام ولا في ذاكرة المحتوى، وجمع الحد الأدنى في نموذج الطلب، وحفظ المحادثات والسجلات بصلاحيات محددة ومدة حفظ معلنة.</td></tr>
 <tr><td><b>نظام حماية حقوق المؤلف</b></td><td>صور وخطوط وموسيقى مرخّصة أو من إنتاج الجهة، وذكر المصدر عند الاقتباس.</td></tr>
 <tr><td><b>نظام مكافحة الجرائم المعلوماتية</b></td><td>لا تشهير، ولا مساس بالخصوصية، ولا نشر لشائعات.</td></tr>
-<tr><td><b>ضوابط المحتوى الإعلامي والإعلان (الهيئة العامة لتنظيم الإعلام)</b></td><td>فصل الإعلان عن الخبر، وعدم نشر محتوى مسيء أو مضلل أو مخالف.</td></tr>
+<tr><td><b>تنظيم الهيئة العامة لتنظيم الإعلام، ونظام الإعلام المرئي والمسموع ولائحته التنفيذية</b></td><td>الالتزام بضوابط المحتوى الإعلامي التي تضعها الهيئة: فصل الإعلان عن الخبر، وعدم نشر محتوى مسيء أو مضلل أو غير ملائم.</td></tr>
 <tr><td><b>مبادئ أخلاقيات الذكاء الاصطناعي، ومبادئ الذكاء الاصطناعي في الإعلام</b></td><td>الشفافية والإفصاح، والتحقق، والخصوصية، والمساءلة البشرية في كل مراحل المحتوى.</td></tr>
 <tr><td><b>سياسات الجهة الداخلية</b></td><td>دليل الهوية المؤسسية، وصلاحيات الاعتماد، وتصنيف الرسائل العاجلة.</td></tr>
 </tbody></table></div>
+<p class="sample">المراجع: <a href="https://www.uqn.gov.sa/details?p=23698">تنظيم الهيئة العامة لتنظيم الإعلام (أم القرى)</a></p>
 </div></section>
 
 <!-- ============ 07 المؤشرات ============ -->
 <section id="s07"><div class="w">
-<div class="sh"><span class="num">العنصر 07</span><h2>مؤشرات الأداء الرئيسية</h2></div>
+<div class="sh"><span class="no" aria-label="العنصر 07">07</span><h2>مؤشرات الأداء الرئيسية</h2></div>
 <p class="lead">خط الأساس من واقع جهة التطبيق، والمستهدف لنهاية المرحلة التجريبية (8 أسابيع).</p>
 <div class="scroll" style="margin-top:28px"><table class="stack">
 <thead><tr><th>المؤشر</th><th>التعريف</th><th>خط الأساس</th><th>المستهدف</th><th>أداة القياس</th><th>الدورية</th></tr></thead>
@@ -301,52 +360,93 @@ html{scroll-padding-top:72px;scroll-behavior:smooth}
 <tr><td><b>زمن الرسالة</b></td><td>من استلام الطلب إلى النشر</td><td>نحو 3 أيام</td><td>يوم عمل واحد لـ80% من الرسائل</td><td>سجل المنصة</td><td>أسبوعي</td></tr>
 <tr><td><b>النسخ اليدوية</b></td><td>نسخ تُنتج يدويًا للرسالة الواحدة</td><td>نحو 5</td><td>نسخة أصل واحدة</td><td>سجل المنصة</td><td>أسبوعي</td></tr>
 <tr><td><b>جولات التعديل</b></td><td>مرات الإعادة قبل الاعتماد</td><td>2</td><td>1</td><td>سجل الاعتماد</td><td>أسبوعي</td></tr>
-<tr><td><b>مركزية الطلبات</b></td><td>نسبة الطلبات الواردة عبر نموذج مُلِمّ</td><td>0% (بريد وواتساب ومكالمات)</td><td>90% من طلبات العمادة</td><td>سجل المنصة</td><td>أسبوعي</td></tr>
+<tr><td><b>مركزية الطلبات</b></td><td>نسبة الطلبات وطلبات التعديل التي تمر عبر مُلم ومحادثة الطلب</td><td>0% (بريد وواتساب ومكالمات)</td><td>90% من طلبات العمادة</td><td>سجل المنصة</td><td>أسبوعي</td></tr>
 <tr><td><b>الالتزام بجدول النشر</b></td><td>رسائل نُشرت في موعدها المجدول</td><td>غير مُقاس اليوم</td><td>95%</td><td>تقويم النشر</td><td>أسبوعي</td></tr>
 <tr><td><b>تذكّر الرسالة</b></td><td>نسبة من يتذكّر رسالة الأسبوع</td><td>استبانة الجمهور قبل الإطلاق</td><td>+20 نقطة مئوية</td><td>استبيان نبض</td><td>كل أسبوعين</td></tr>
 <tr><td><b>الوصول في البوابة</b></td><td>نسبة الموظفين الذين فتحوا الرسالة</td><td>يُقاس في الأسبوع الأول</td><td>60%</td><td>تحليلات البوابة</td><td>أسبوعي</td></tr>
+<tr><td><b>التفاعل في البوابة</b></td><td>نسبة من ضغطوا «التفاصيل» من فاتحي الرسالة</td><td>يُقاس في الأسبوع الأول</td><td>20%</td><td>تحليلات البوابة</td><td>أسبوعي</td></tr>
 <tr><td><b>السلامة التحريرية</b></td><td>أخطاء جوهرية منشورة</td><td>غير مُقاس اليوم</td><td>صفر، والتصحيح في موعده</td><td>سجل التصحيحات</td><td>شهري</td></tr>
 </tbody></table></div>
 </div></section>
 
 <!-- ============ 08 الهوية ============ -->
 <style>
-.idgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;margin-top:28px}
-.logo{background:var(--night);color:var(--ivory);border-radius:16px;padding:34px;display:flex;flex-direction:column;justify-content:center;min-height:260px}
-.logo .lg{font-size:96px;font-weight:700;line-height:1}
-.logo .lg2{display:flex;gap:26px;align-items:center;margin-top:22px}
-.logo .lg2 span{font-size:40px;font-weight:700}.logo .lg2 .inv{background:var(--ivory);color:var(--night);padding:2px 16px;border-radius:10px}
-.sw{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.idgrid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:16px;margin-top:28px}
+.lgl{background:var(--lav-l);border:1px solid var(--line);border-radius:16px;padding:30px;display:grid;place-items:center;min-height:250px}.lgl .mark{width:min(420px,100%);height:auto}
+.lgv{display:grid;grid-template-columns:1.4fr .6fr;gap:16px;margin-top:16px}
+.lgv div{border-radius:16px;display:grid;place-items:center;padding:22px;min-height:130px}
+.lgv .d{background:var(--violet)}.lgv .d .mark{width:min(230px,100%);height:auto}
+.lgv .l{background:var(--lav-l)}.lgv .l .mark{width:58px;height:auto}
+.sw{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
 .sw div{border-radius:14px;border:1px solid var(--line);overflow:hidden;background:var(--card)}
-.sw i{display:block;height:92px}
+.sw i{display:block;height:78px}
 .sw p{padding:10px 12px;font-size:13.5px;line-height:1.5;color:var(--ink2)}.sw b{display:block;color:var(--ink);font-size:14px}
 .type{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px;margin-top:16px}
-.type .t1{font-size:40px;font-weight:700;line-height:1.2}.type .t2{font-size:22px;font-weight:500;margin-top:6px}.type .t3{font-size:16px;color:var(--ink2);margin-top:6px}.type .t4{font-family:Amiri,serif;font-size:22px;margin-top:10px}
+.type .t1{font-size:36px;font-weight:700;line-height:1.25;color:var(--violet)}.type .t2{font-size:20px;font-weight:500;margin-top:6px}.type .t3{font-size:16px;color:var(--ink2);margin-top:6px}
+.type small{display:block;color:var(--muted);font-size:12.5px;margin-top:8px}
+.icrow{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px;margin-top:16px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 14px}
+.icrow div{display:flex;flex-direction:column;align-items:center;gap:8px;text-align:center}.icrow small{font-size:13px;color:var(--ink2);line-height:1.4}
+.pat{border-radius:16px;min-height:220px;background:var(--lav-l) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 360' preserveAspectRatio='xMidYMax slice'%3E%3Cpath d='M30 360V110Q30 70 70 70H210Q250 70 250 110V360Z' fill='%23CFC4F3' opacity='0.55'/%3E%3Cpath d='M140 360V82Q140 36 186 36H514Q560 36 560 82V360Z' fill='%23DCD3F7' opacity='0.6'/%3E%3Cpath d='M200 360C330 330 520 250 600 105V360Z' fill='%23A99AE6' opacity='0.6'/%3E%3Cpath d='M390 360C480 345 565 300 600 245V360Z' fill='%238B7ACB' opacity='0.5'/%3E%3Crect x='520' y='0' width='44' height='8' rx='2' fill='%23A99AE6'/%3E%3C/svg%3E") no-repeat bottom/cover;display:flex;align-items:flex-start;padding:18px;font-size:14.5px;color:var(--ink2);font-weight:400}.pat b{color:var(--violet)}.pat>span{background:rgba(248,246,242,.85);border-radius:12px;padding:10px 12px;max-width:340px}
 .dd{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:14px}
-.dd div{border-radius:12px;padding:14px;font-size:15px}.dd .y{background:#EAF2EC}.dd .n2{background:var(--soft)}
+.dd div{border-radius:12px;padding:14px;font-size:15px}.dd .y{background:var(--lav-l)}.dd .n2{background:#EFECE6;color:var(--ink2)}
 .dd small{display:block;font-weight:700;font-size:13px;margin-bottom:4px}
-@media(max-width:820px){.idgrid,.dd{grid-template-columns:1fr}.logo .lg{font-size:72px}}
+.donts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:16px}
+.donts div{background:var(--lav-l);border:1px solid var(--line);border-radius:14px;padding:14px;font-size:14px;color:var(--ink2);line-height:1.6}.donts b{color:var(--violet);margin-inline-end:4px}
+.gb{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 18px;margin-top:16px}.gb h3{font-size:16.5px;margin-bottom:6px}.gb ul{margin:0;padding-inline-start:20px;font-size:14.5px;color:var(--ink2)}.gb li{margin:3px 0}.gb b{color:var(--violet)}
+.gref{display:inline-block;font-size:12px;font-weight:600;color:var(--violet);background:var(--lav-l);border-radius:6px;padding:1px 8px;margin-inline-end:8px;margin-bottom:6px}
+.swh{font-size:14.5px;color:var(--ink2);margin-bottom:10px}
+.gal{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end}
+.gal figure{margin:0;flex:0 1 auto}.gal img{display:block;height:250px;width:auto;max-width:100%;object-fit:cover;border-radius:14px;border:1px solid var(--line)}.gal figcaption{font-size:13px;color:var(--muted);margin-top:6px}
+@media(max-width:820px){.gal img{height:170px}}
+.overview{margin-top:30px;border-radius:18px;overflow:hidden;border:1px solid var(--line);background:var(--card)}.overview img{display:block;width:100%;height:auto}
+.overview p{padding:12px 16px;font-size:13.5px;color:var(--muted)}
+.guide{display:inline-flex;align-items:center;gap:8px;min-height:44px;margin-top:16px;padding:0 18px;border-radius:999px;background:var(--violet);color:#fff;text-decoration:none;font-weight:600;font-size:15px}
+@media(max-width:900px){.icrow{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:16px}.donts{grid-template-columns:1fr 1fr}}
+@media(max-width:820px){.idgrid,.dd{grid-template-columns:1fr}}@media(max-width:480px){.donts,.lgv{grid-template-columns:1fr}}
 </style>
 <section id="s08"><div class="w">
-<div class="sh"><span class="num">العنصر 08</span><h2>دليل الهوية البصرية والتحريرية</h2></div>
-<p class="lead">هوية هادئة بلون واحد حاد: خلفية ليلية، ونص عاجي، ونقطة حمراء هي الرسالة. تُستخدم النقطة بقلة، فقيمتها في ندرتها.</p>
+<div class="sh"><span class="no" aria-label="العنصر 08">08</span><h2>دليل الهوية البصرية والتحريرية</h2></div>
+<p class="lead">نجمع ما تفرّق، ونوحّد الرسالة عبر القنوات: من الطلب والتحرير إلى الاعتماد والجدولة والنشر والقياس. هوية عربية أولًا، تجمع الوضوح والحداثة والطابع المحلي. صمّمتها عضوة الفريق وفاء العريفي، وكل ما في هذا القسم من دليلها المرفق.</p>
+<a class="guide" href="MULIM_Brand_Guidelines.pdf" target="_blank" rel="noopener">دليل الهوية البصرية كاملًا · PDF، 17 صفحة</a>
 <div class="idgrid">
-<div class="logo"><div class="lg">مُلِمّ<span class="dot"></span></div><div class="lg2"><span>مُلِمّ<span class="dot"></span></span><span class="inv">مُلِمّ<span class="dot"></span></span></div><p class="cap" style="text-align:start;margin-top:18px">الشعار كلمة واحدة بخط IBM Plex Sans Arabic Bold، والنقطة الحمراء تستقر في آخرها. لا يُمدّ ولا يُلوّن بغير ألوان الهوية.</p></div>
 <div>
+<div class="lgl"><svg class="mark" viewBox="60 20 880 440" role="img" aria-label="شعار مُلم الرئيسي"><use href="#lg-sym"/><use href="#lg-word" style="color:#2E1A4A"/></svg></div>
+<div class="lgv"><div class="d"><svg class="mark" viewBox="60 20 880 440" role="img" aria-label="شعار مُلم على خلفية داكنة"><use href="#lg-sym"/><use href="#lg-word" style="color:#fff"/></svg></div><div class="l"><svg class="mark" viewBox="640 60 292 400" role="img" aria-label="رمز مُلم"><use href="#lg-sym"/></svg></div></div>
+<div class="gb"><span class="gref">الدليل · 02</span><h3>فلسفة الشعار: تعدد القنوات، ووحدة المصدر</h3><ul><li><b>الشاشات المتداخلة:</b> تعدد قنوات النشر.</li><li><b>التداخل:</b> جمع المحتوى في منصة واحدة.</li><li><b>الكتابة العربية:</b> حضور محلي واضح.</li><li><b>اللافندر:</b> استلهام من ألوان الطبيعة السعودية.</li></ul></div>
+<div class="gb"><span class="gref">الدليل · 05</span><h3>مساحة الأمان والحجم</h3><ul><li>مساحة فارغة حول الشعار لا تقل عن ارتفاع الرمز الصغير، وحدةً للقياس.</li><li>الحد الأدنى المقترح: 120 بكسل رقميًا، أو 30 مم مطبوعًا.</li><li>يُختبر وضوح الاسم قبل اعتماد أي حجم أصغر.</li></ul></div>
+</div>
+<div>
+<p class="swh"><span class="gref">الدليل · 07</span>لافندر مستوحى من الطبيعة المحلية، مع بنفسجي عميق للوضوح.</p>
 <div class="sw">
-<div><i style="background:#111113"></i><p><b>ليلي</b><bdi dir="ltr">#111113</bdi> · الخلفية 60%</p></div>
-<div><i style="background:#F2EEE6"></i><p><b>عاجي</b><bdi dir="ltr">#F2EEE6</bdi> · النص والمساحات 35%</p></div>
-<div><i style="background:#F2552C"></i><p><b>الرسالة</b><bdi dir="ltr">#F2552C</bdi> · لمسة واحدة 5%</p></div>
+<div><i style="background:#3B2C6E"></i><p><b>بنفسجي عميق</b><bdi dir="ltr">#3B2C6E</bdi> · التنقل والعناوين والخلفيات الداكنة</p></div>
+<div><i style="background:#A99AE6"></i><p><b>لافندر</b><bdi dir="ltr">#A99AE6</bdi> · العناصر النشطة والإبراز</p></div>
+<div><i style="background:#E7E2FF"></i><p><b>لافندر فاتح</b><bdi dir="ltr">#E7E2FF</bdi> · البطاقات والخلفيات الثانوية</p></div>
+<div><i style="background:#F8F6F2"></i><p><b>أبيض دافئ</b><bdi dir="ltr">#F8F6F2</bdi> · الخلفية الأساسية</p></div>
 </div>
-<div class="type"><div class="t1">عنوان الشاشة</div><div class="t2">عنوان فرعي بوزن متوسط</div><div class="t3">نص البوابة بوزن عادي، سطر مريح وقراءة واضحة على الشاشات والجوال.</div><div class="t4">لَمَّ الشَّعَثَ — خط Amiri للاقتباس فقط</div></div>
+<div class="type"><div class="t1">رسالة واحدة في كل مكان</div><div class="t2">العناوين الفرعية بوزن Medium</div><div class="t3">منصة واحدة تجمع محتوى الاتصال المؤسسي وتسهّل إدارته.</div><small>IBM Plex Sans Arabic وحده: Bold للعناوين، وMedium للفرعية، وRegular للنصوص.</small></div>
 </div>
 </div>
-<div class="three">
-<div class="box"><h3>تصميم المنشورات</h3><ul><li>مساحة فارغة واسعة، وعنصر واحد يقود العين.</li><li>كل شيء يصعد من الأسفل في الحركة، ولا شيء يتحرك جانبيًا.</li><li>شعار الجهة صاحبة الرسالة أعلى اليمين.</li></ul></div>
-<div class="box"><h3>الصور والقوالب</h3><ul><li>صور حقيقية من الجهة، بلا صور مخزّنة عامة.</li><li>ثلاثة قوالب: شاشة أفقية 16:9، وعمودية 9:16، وبطاقة بوابة.</li><li>الإنفوجرافيك من اليمين لليسار، برقم كبير وخطوات مرقمة.</li></ul></div>
-<div class="box"><h3>الفيديو والصوت</h3><ul><li>طباعة حركية بالسطر أو الكلمة، لا حرفًا حرفًا، حفاظًا على اتصال الحروف.</li><li>مقاطع 15 ثانية للشاشات، وموجز صوتي 45 ثانية للبوابة.</li></ul></div>
+<p class="swh" style="margin-top:22px"><span class="gref">الدليل · 10</span>أيقونات خطية بسيطة ومتسقة لمراحل الرسالة.</p>
+<div class="icrow" aria-label="أيقونات مراحل الرسالة"><div><span class="tile"><svg class="ico" aria-hidden="true"><use href="#i-req"/></svg></span><small>الطلب</small></div><div><span class="tile"><svg class="ico" aria-hidden="true"><use href="#i-edit"/></svg></span><small>التحرير</small></div><div><span class="tile"><svg class="ico" aria-hidden="true"><use href="#i-adapt"/></svg></span><small>التكييف الآلي</small></div><div><span class="tile"><svg class="ico" aria-hidden="true"><use href="#i-ok"/></svg></span><small>الاعتماد</small></div><div><span class="tile"><svg class="ico" aria-hidden="true"><use href="#i-cal"/></svg></span><small>الجدولة والنشر</small></div><div><span class="tile"><svg class="ico" aria-hidden="true"><use href="#i-kpi"/></svg></span><small>القياس</small></div></div>
+<div class="two">
+<div class="pat"><span><span class="gref">الدليل · 09</span><b>النمط البصري:</b> تكرار الإطارات المتداخلة يرمز إلى انتقال الرسالة بين القنوات. يُستخدم في الخلفيات والأغلفة وأطراف التصاميم دون منافسة النص.</span></div>
+<div class="box"><h3>القوالب والوسائط</h3><ul><li>ثلاثة قوالب: شاشة أفقية 16:9، وعمودية 9:16، وبطاقة بوابة، بالشعار أعلى الشاشة والجهة صاحبة الرسالة ظاهرة.</li><li>صور حقيقية من الجهة، والإنفوجرافيك من اليمين لليسار برقم كبير.</li><li>طباعة حركية بالسطر أو الكلمة، لا حرفًا حرفًا، حفاظًا على اتصال الحروف.</li></ul></div>
 </div>
-<h3 style="margin-top:38px">الهوية التحريرية: صوت مُلِمّ</h3>
+<div class="donts">
+<div><b>×</b>عدم تغيير الألوان المعتمدة.</div>
+<div><b>×</b>عدم تمديد الشعار أو ضغطه.</div>
+<div><b>×</b>عدم وضعه على خلفية مزدحمة أو ضعيفة التباين.</div>
+<div><b>×</b>عدم تدوير الرمز أو فصل عناصره عشوائيًا.</div>
+</div>
+<p class="swh" style="margin-top:30px"><span class="gref">الدليل · 12 و14</span>تطبيقات الهوية: حضور متسق في البيئة المؤسسية، على المقاسات الأفقية والعمودية.</p>
+<div class="gal">
+<figure><img src="app_screen169.jpg" alt="شاشة رقمية أفقية بهوية مُلم: خلفية بنفسجية وعبارة رسالة واحدة في كل مكان" width="474" height="359" loading="lazy"><figcaption>شاشة أفقية 16:9</figcaption></figure>
+<figure><img src="app_screen916.jpg" alt="شاشة عمودية بهوية مُلم في بهو مبنى" width="310" height="359" loading="lazy"><figcaption>شاشة عمودية 9:16</figcaption></figure>
+<figure><img src="app_wall.jpg" alt="شعار مُلم مجسّمًا على واجهة مبنى" width="450" height="430" loading="lazy"><figcaption>لافتة المبنى</figcaption></figure>
+<figure><img src="app_badge.jpg" alt="بطاقة تعريف بشعار مُلم" width="214" height="359" loading="lazy"><figcaption>بطاقة التعريف</figcaption></figure>
+</div>
+<p class="sample">تصوّرات تطبيقية من دليل الهوية للعرض، وليست صورًا من الموقع.</p>
+<h3 style="margin-top:38px">الهوية التحريرية: صوت مُلم</h3>
 <p class="lead">مؤسسي ودود: واضح كإعلان رسمي، وقريب كزميل. يقول الخبر أولًا، ويختصر، ويخاطب القارئ مباشرة.</p>
 <div class="dd">
 <div class="y"><small>نكتب هكذا</small>التسجيل المبكر يبدأ الأحد 8 صباحًا. سجّل من البوابة في دقيقتين.</div>
@@ -356,13 +456,15 @@ html{scroll-padding-top:72px;scroll-behavior:smooth}
 
 <!-- ============ 09 الذكاء الاصطناعي ============ -->
 <section id="s09"><div class="w">
-<div class="sh"><span class="num">العنصر 09</span><h2>مجالات توظيف الذكاء الاصطناعي في المشروع</h2></div>
+<div class="sh"><span class="no" aria-label="العنصر 09">09</span><h2>مجالات توظيف الذكاء الاصطناعي في المشروع</h2></div>
 <p class="lead">الذكاء الاصطناعي يسرّع المحرر ولا يحلّ محله: يقترح، والإنسان يعتمد، والمحتوى الآلي يُوسَم.</p>
 <div class="scroll" style="margin-top:28px"><table class="stack">
 <thead><tr><th>المجال</th><th>ماذا يفعل</th><th>أين في الرحلة</th><th>الضابط البشري</th></tr></thead>
 <tbody>
 <tr><td><b>تكييف الرسالة للقنوات</b></td><td>يحوّل الأصل إلى عنوان شاشة 12 كلمة، ونسخة عمودية، وملخص بوابة 40 كلمة</td><td>الإنتاج</td><td>المحرر يعدّل ويعتمد كل صيغة</td></tr>
-<tr><td><b>فرز الطلبات</b></td><td>يصنّف الطلب حسب المحور والأولوية، وينبّه للحقول الناقصة</td><td>الاستقبال</td><td>المشغّل يؤكد التصنيف</td></tr>
+<tr><td><b>مساعد الطلب</b></td><td>يفحص الطلب قبل إرساله وينبّه لما ينقصه، ويصنّفه حسب المحور والأولوية، ويجيب عن أسئلة الاستخدام من دليل المنصة</td><td>الاستقبال</td><td>المشغّل يؤكد التصنيف، والمساعد لا يعتمد شيئًا</td></tr>
+<tr><td><b>ذاكرة المحتوى</b></td><td>يصنّف الرسائل المعتمدة بالجهة والمحور والموسم، ويقترح رسالة سابقة مشابهة عند وصول طلب جديد</td><td>الاستقبال والإنتاج</td><td>المحرر يقرر إعادة الاستخدام ويحدّث التواريخ</td></tr>
+<tr><td><b>تلخيص محادثة الطلب</b></td><td>يلخّص النقاش الطويل في القرار والتعديلات المطلوبة</td><td>المراجعة</td><td>صاحب الطلب يؤكد الملخص</td></tr>
 <tr><td><b>التدقيق اللغوي</b></td><td>يقترح تصحيحات إملائية ونحوية ويوحّد صيغ الأرقام والتواريخ</td><td>المراجعة</td><td>المدقق يقبل أو يرفض</td></tr>
 <tr><td><b>العناوين والبدائل</b></td><td>يقترح 3 عناوين لكل رسالة، ونصًا بديلًا للصور</td><td>الإنتاج</td><td>المحرر يختار</td></tr>
 <tr><td><b>الإنفوجرافيك</b></td><td>يحوّل نص الإجراء الطويل إلى خطوات مرقمة جاهزة للقالب</td><td>الإنتاج</td><td>المصمم يراجع الدقة</td></tr>
@@ -374,39 +476,39 @@ html{scroll-padding-top:72px;scroll-behavior:smooth}
 <h3 style="margin-top:38px">الأداة المقترحة للتشغيل</h3>
 <div class="two">
 <div class="box"><h3>هيوماين شات بنموذج «علّام»</h3><p>نموذج عربي طُوّر في المملكة، ومستضاف على بنية وطنية، وتقول الشركة إنه متوافق مع نظام حماية البيانات الشخصية، ومتاح مجانًا داخل المملكة. نقترحه أداة الكتابة في التشغيل، لأن نصوص الجهة تبقى داخل المملكة. والربط المؤسسي بعرض سعر.</p></div>
-<div class="box"><h3>محرّك مستقل عن النموذج</h3><p>قواعد التحرير في مُلِمّ تُكتب مرة واحدة: عدد الكلمات لكل قناة، والنبرة، ومنع إضافة معلومة غير موجودة في الأصل. وتعمل مع أي نموذج. والنسخة الحية أدناه تعمل بنموذج Claude داخل منصة Claude لأغراض العرض فقط.</p></div>
+<div class="box"><h3>محرّك مستقل عن النموذج</h3><p>قواعد التحرير في مُلم تُكتب مرة واحدة: عدد الكلمات لكل قناة، والنبرة، ومنع إضافة معلومة غير موجودة في الأصل. وتعمل مع أي نموذج. والنسخة الحية أدناه تعمل بنموذج Claude داخل منصة Claude لأغراض العرض فقط.</p></div>
 </div>
 <p class="sample">المصادر: <a href="https://gulfnews.com/world/gulf/saudi/saudi-arabia-launches-humain-chat-its-most-advanced-arabic-ai-1.500246219">Gulf News</a> · <a href="https://www.arabnews.com/node/2614195">Arab News</a></p>
 
 <style>
-.tool{background:var(--night);color:var(--ivory);border-radius:20px;padding:26px;margin-top:30px}
-.tool h3{color:#fff}.tool .ts{color:#bdb7ab;font-size:15px;margin-top:4px}
-.tool label{display:block;font-size:13.5px;color:#bdb7ab;margin:16px 0 6px}
-.tool textarea,.tool select{width:100%;font:16px/1.8 var(--f);color:var(--ink);background:var(--paper);border:1px solid #3a3a40;border-radius:12px;padding:12px 14px}
+.tool{background:var(--violet);color:var(--ivory);border-radius:20px;padding:26px;margin-top:30px}
+.tool h3{color:#fff}.tool .ts{color:var(--on-dark2);font-size:15px;margin-top:4px}
+.tool label{display:block;font-size:13.5px;color:var(--on-dark2);margin:16px 0 6px}
+.tool textarea,.tool select{width:100%;font:16px/1.8 var(--f);color:var(--ink);background:var(--paper);border:1px solid var(--dline);border-radius:12px;padding:12px 14px}
 .tool select{min-height:46px;padding:0 12px}
-.tool textarea:focus-visible,.tool select:focus-visible,.tool button:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.tool textarea:focus-visible,.tool select:focus-visible,.tool button:focus-visible{outline:3px solid var(--lav);outline-offset:2px}
 .tctl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr)) auto;gap:12px;align-items:end}
 .tool button{min-height:46px;border-radius:999px;border:0;padding:0 20px;font:600 15px var(--f);cursor:pointer}
-#go{background:var(--red);color:#fff}#go:disabled{opacity:.5;cursor:not-allowed}
-#stop{background:#2c2c32;color:#fff}
-.st{font-size:14px;color:#d6d0c5;margin-top:14px;min-height:1.8em}.st.err{color:#ffb39c}
+#go{background:var(--lav);color:var(--violet)}#go:disabled{opacity:.5;cursor:not-allowed}
+#stop{background:#2A1F55;color:#fff}
+.st{font-size:14px;color:var(--on-dark);margin-top:14px;min-height:1.8em}.st.err{color:#FFC2B3}
 .outs{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,.6fr) minmax(0,1fr);gap:16px;margin-top:16px;align-items:start}
-.oc .meta{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:8px;font-size:12.5px;color:#a9a397;flex-wrap:wrap}
-.okc{color:#9fe0b0}.bad{color:#ffb39c}
-.ap{background:transparent;border:1px solid #4a4a52 !important;color:#f2eee6;min-height:34px !important;padding:0 12px !important;font-size:13px !important}
-.ap.on{background:#1f3a29;border-color:#2f6b45 !important}
+.oc .meta{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:8px;font-size:12.5px;color:var(--on-dark2);flex-wrap:wrap}
+.okc{color:var(--lav-l)}.bad{color:#FFC2B3}
+.ap{background:transparent;border:1px solid var(--dline) !important;color:var(--warm);min-height:34px !important;padding:0 12px !important;font-size:13px !important}
+.ap.on{background:var(--lav);border-color:var(--lav) !important;color:var(--violet)}
 .extra{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:16px}
-.extra>div{background:var(--night2);border:1px solid #2b2b31;border-radius:14px;padding:16px;font-size:14px;color:#d6d0c5}
+.extra>div{background:var(--night2);border:1px solid var(--dline);border-radius:14px;padding:16px;font-size:14px;color:var(--on-dark)}
 .extra b{display:block;color:#fff;font-size:14.5px;margin-bottom:6px}
 .extra ol,.extra ul{margin:0;padding-inline-start:18px}.extra li{margin:4px 0}
-.extra s{color:#ffb39c;text-decoration-thickness:1px}
-.tool .disc{font-size:12.5px;color:#a9a397;margin-top:14px}
-.badge{display:inline-block;font-size:12px;background:#2c2c32;border-radius:999px;padding:2px 10px;color:#d6d0c5}
+.extra s{color:var(--on-dark2);text-decoration-thickness:1px}
+.tool .disc{font-size:12.5px;color:var(--on-dark2);margin-top:14px}
+.badge{display:inline-block;font-size:12px;background:#2A1F55;border-radius:999px;padding:2px 10px;color:var(--on-dark)}
 @media(max-width:900px){.outs{grid-template-columns:1fr 1fr}.outs>div:first-child{grid-column:1/-1}.extra{grid-template-columns:1fr}.tctl{grid-template-columns:1fr 1fr}}
 @media(max-width:560px){.outs,.tctl{grid-template-columns:1fr}}
 </style>
 <div class="tool" id="tool">
-<h3>جرّب محرّك مُلِمّ للكتابة العربية</h3>
+<h3>جرّب محرّك مُلم للكتابة العربية</h3>
 <p class="ts">الصق رسالة الجهة كما وصلت، واحصل على صيغ القنوات الثلاث، وعناوين بديلة، وملاحظات تدقيق، وما ينقص الرسالة.</p>
 <label for="src">الرسالة الأصلية من الجهة</label>
 <textarea id="src" name="src" rows="6">تتشرف عمادة شؤون الطلاب بإحاطة جميع الطلاب والطالبات علمًا بأنه سيتم بإذن الله البدء في عملية التسجيل المبكر للمقررات الدراسية للفصل الدراسي الثاني وذلك اعتبارًا من يوم الأحد الموافق 27 ديسمبر 2026 في تمام الساعة الثامنة صباحًا عبر البوابة الداخلية، ويستمر التسجيل حتى يوم الخميس 31 ديسمبر 2026. ونأمل من الجميع مراجعة الخطة الدراسية والتواصل مع المرشد الأكاديمي عند الحاجة، علمًا بأن الأولوية للطلاب المتوقع تخرجهم.</textarea>
@@ -418,9 +520,9 @@ html{scroll-padding-top:72px;scroll-behavior:smooth}
 </div>
 <p class="st" id="st" aria-live="polite">المعروض أدناه مثال جاهز. التجربة الحية تعمل عند فتح الصفحة من رابطها في Claude.</p>
 <div class="outs">
-<div class="oc"><div class="sc169"><div class="from" id="o_org">عمادة شؤون الطلاب</div><div class="mid"><div><div class="hd" id="o_h"></div><div class="sb" id="o_s"></div></div><div class="day" id="o_big1"></div></div><div class="ft"><span id="o_cta"></span><span>مُلِمّ<span class="dot"></span></span></div></div>
+<div class="oc"><div class="sc169"><div class="top"><div class="from" id="o_org">عمادة شؤون الطلاب</div><svg class="mark" viewBox="60 20 880 440" role="img" aria-label="مُلم"><use href="#lg-sym"/><use href="#lg-word" style="color:#fff"/></svg></div><div class="mid"><div><div class="hd" id="o_h"></div><div class="sb" id="o_s"></div></div><div class="day" id="o_big1"></div></div><div class="ft"><span id="o_cta"></span><span></span></div></div>
 <div class="meta"><span id="m1"></span><button class="ap" type="button" data-k="1">اعتماد المحرر</button></div></div>
-<div class="oc"><div class="sc916"><div class="u" id="o_org2">عمادة شؤون الطلاب</div><div><div class="c3" id="o_big" style="font-size:clamp(34px,4.4vw,56px)"></div><div class="u" id="o_lbl" style="margin-top:6px"></div></div><div class="st2" id="o_steps" style="text-align:start;font-size:12.5px;color:#d6d0c5;line-height:1.9"></div></div>
+<div class="oc"><div class="sc916"><div><svg class="mark" viewBox="60 20 880 440" role="img" aria-label="مُلم"><use href="#lg-sym"/><use href="#lg-word" style="color:#fff"/></svg><div class="u org" id="o_org2">عمادة شؤون الطلاب</div></div><div><div class="c3" id="o_big" style="font-size:clamp(34px,4.4vw,56px)"></div><div class="u" id="o_lbl" style="margin-top:6px"></div></div><div class="st" id="o_steps"></div></div>
 <div class="meta"><span id="m2"></span><button class="ap" type="button" data-k="2">اعتماد</button></div></div>
 <div class="oc"><div class="portal"><div class="pt"><span>البوابة الداخلية · أخبار</span><span>مسودة</span></div><div class="pb"><h4 id="o_pt"></h4><p id="o_ps"></p><div class="chips" id="o_tags"></div><p class="ai">مسودة مولّدة بالذكاء الاصطناعي، بانتظار مراجعة المحرر.</p></div></div>
 <div class="meta"><span id="m3"></span><span style="display:flex;gap:6px"><button class="ap" type="button" id="cp">نسخ</button><button class="ap" type="button" data-k="3">اعتماد</button></span></div></div>
@@ -432,16 +534,60 @@ html{scroll-padding-top:72px;scroll-behavior:smooth}
 </div>
 <p class="disc">كل ما يخرج هنا مسودة مولّدة بالذكاء الاصطناعي، ولا يُنشر قبل مراجعة المحرر واعتماد الجهة. والمحرّك ممنوع من إضافة أي معلومة غير موجودة في الرسالة الأصلية.</p>
 </div>
+
+<style>
+.asst{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:26px;margin-top:24px;display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:26px}
+.asst h3{color:var(--violet)}.asst .ts{color:var(--ink2);font-size:15px;margin-top:4px}
+.asst .rules{margin:14px 0 0;padding-inline-start:20px;font-size:14px;color:var(--ink2)}.asst .rules li{margin:3px 0}
+.chat{background:var(--warm);border:1px solid var(--line);border-radius:16px;display:flex;flex-direction:column;min-height:420px}
+.log{flex:1;padding:16px;display:flex;flex-direction:column;gap:10px;max-height:460px;overflow-y:auto}
+.bq{max-width:88%;border-radius:14px;padding:10px 14px;font-size:14.5px;line-height:1.75}
+.bq.u{align-self:flex-start;background:var(--violet);color:#fff;border-start-start-radius:4px}
+.bq.a{align-self:flex-end;background:#fff;border:1px solid var(--line);border-start-end-radius:4px}
+.bq.a .who{display:flex;align-items:center;gap:6px;font-size:12px;color:var(--violet);font-weight:600;margin-bottom:4px}.bq.a .who .ico{width:16px;height:16px}
+.bq ul{list-style:none;margin:8px 0 0;padding:0;display:grid;gap:4px}
+.bq li{display:flex;gap:8px;font-size:14px}.bq li b{flex:none;width:20px;height:20px;border-radius:50%;display:grid;place-items:center;font-size:12px}
+.bq li.y b{background:var(--lav-l);color:var(--violet)}.bq li.n b{background:#F6E3DD;color:#8A3B26}
+.bq .ask{margin-top:8px;font-weight:600;color:var(--violet)}.bq .tip{margin-top:6px;font-size:13px;color:var(--muted)}
+.qk{display:flex;gap:6px;flex-wrap:wrap;padding:0 16px 10px}
+.qk button{font:500 13px var(--f);border:1px solid var(--lav);background:#fff;color:var(--violet);border-radius:999px;min-height:36px;padding:0 12px;cursor:pointer}
+.qk button:hover{background:var(--lav-l)}
+.ain{display:flex;gap:8px;padding:12px 16px;border-top:1px solid var(--line)}
+.ain textarea{flex:1;font:15px/1.7 var(--f);color:var(--ink);border:1px solid var(--line);border-radius:12px;padding:8px 12px;resize:vertical;min-height:46px;background:#fff}
+.ain button{min-height:46px;min-width:46px;border:0;border-radius:12px;background:var(--violet);color:#fff;font:600 15px var(--f);padding:0 16px;cursor:pointer}.ain button:disabled{opacity:.45;cursor:not-allowed}
+.asst :focus-visible{outline:3px solid var(--lav);outline-offset:2px}
+.ast{font-size:13.5px;color:var(--muted);padding:0 16px 12px;min-height:1.6em}.ast.err{color:#8A3B26}
+@media(max-width:900px){.asst{grid-template-columns:1fr}}
+</style>
+<div class="asst" id="assist">
+<div>
+<span class="tile"><svg class="ico" aria-hidden="true"><use href="#i-ai"/></svg></span>
+<h3 style="margin-top:12px">جرّب مساعد الطلب</h3>
+<p class="ts">اكتب طلبك كما ترسله عادة في الواتساب، أو اسأل عن طريقة الاستخدام. يفحص المساعد الطلب قبل أن يصل إلى الفريق، فيصل مكتملًا من أول مرة.</p>
+<ul class="rules">
+<li>يفحص: الجهة، والقناة، والموعد، والمكان، والفئة، والرابط.</li>
+<li>يسأل عمّا ينقص، ولا يخترع موعدًا أو رقمًا.</li>
+<li>يجيب عن الاستخدام من دليل المنصة فقط، وما لا يعرفه يحوّله إلى محادثة الطلب.</li>
+<li>يقترح ولا يعتمد: الاعتماد للجهة والمحرر.</li>
+</ul>
+</div>
+<div class="chat">
+<div class="log" id="alog" aria-live="polite"></div>
+<div class="qk" id="aqk"><button type="button" data-q="نبغى إعلان عن معرض الأندية الطلابية على الشاشات">طلب ناقص: معرض الأندية</button><button type="button" data-q="كيف أتابع حالة طلبي؟">كيف أتابع حالة طلبي؟</button><button type="button" data-q="متى يُنشر طلبي بعد إرساله؟">متى يُنشر طلبي؟</button></div>
+<div class="ain"><label for="aq" class="vh">اكتب طلبك أو سؤالك</label><textarea id="aq" name="aq" rows="2" placeholder="اكتب طلبك أو سؤالك…"></textarea><button type="button" id="ask" disabled>أرسل</button></div>
+<p class="ast" id="ast">الأزرار أعلاه تعرض أمثلة جاهزة. الكتابة الحرة تعمل عند فتح الصفحة من رابطها في Claude.</p>
+</div>
+</div>
 </div></section>
 
 <!-- ============ 10 آفاق التطوير ============ -->
 <section id="s10"><div class="w">
-<div class="sh"><span class="num">العنصر 10</span><h2>آفاق التطوير المستقبلية</h2></div>
+<div class="sh"><span class="no" aria-label="العنصر 10">10</span><h2>آفاق التطوير المستقبلية</h2></div>
 <p class="lead">المرحلة الأولى تعمل بالموارد الحالية للجهة وبتكلفة منخفضة، والتوسع يُبنى على نتائج التجربة.</p>
 <div class="three">
-<div class="box"><h3>التوسع في القنوات</h3><p>إضافة البريد الإلكتروني المؤسسي قناة ثالثة، ثم تطبيق الجوال للمنسوبين.</p></div>
+<div class="box"><h3>التوسع في القنوات</h3><p>إضافة البريد الإلكتروني المؤسسي قناة ثالثة، ثم تطبيق الجوال للمنسوبين، مع إشعارات محادثة الطلب على الجوال.</p></div>
 <div class="box"><h3>التوسع في الجهات</h3><p>من عمادة شؤون الطلاب إلى بقية العمادات والكليات، ثم إلى جهات أخرى تعاني المشكلة نفسها.</p></div>
-<div class="box"><h3>التوسع في الذكاء</h3><p>تعلّم نبرة كل جهة من أرشيفها المعتمد، وتقارير أثر تقارن القنوات ببعضها.</p></div>
+<div class="box"><h3>التوسع في الذكاء</h3><p>تحويل مُلم إلى خادم MCP، فيستطيع أي مساعد ذكي، ومنها المساعدات المبنية على «علّام»، أن ينشئ الطلبات ويحوّل الرسائل ويجدول النشر بالمحادثة. وتعلّم نبرة كل جهة من ذاكرة محتواها المعتمد.</p></div>
 </div>
 <h3 style="margin-top:38px">الميزانية التشغيلية التقديرية</h3>
 <div class="scroll" style="margin-top:14px"><table class="stack">
@@ -451,6 +597,8 @@ html{scroll-padding-top:72px;scroll-behavior:smooth}
 <tr><td><b>استضافة المنصة والنطاق</b></td><td>نحو 1,000 ريال</td><td>خادم سحابي أساسي ونطاق</td></tr>
 <tr><td><b>التصميم والمونتاج والإنتاج الصوتي</b></td><td>ضمن رخص الجهة الحالية</td><td>أدوات يملكها قسم الميديا</td></tr>
 <tr><td><b>إدارة المنصة والمحتوى</b></td><td>ضمن الكادر الحالي</td><td>المشغّلون الثلاثة، بلا توظيف جديد</td></tr>
+<tr><td><b>التصوير</b></td><td>ضمن موارد الجهة</td><td>مصورو قسم الميديا، وصور حقيقية من الجهة</td></tr>
+<tr><td><b>التسويق الداخلي للإطلاق</b></td><td>ضمن قنوات الجهة</td><td>الشاشات والبوابة والبريد، بلا إعلان مدفوع</td></tr>
 <tr><td><b>ربط نظام الشاشات</b></td><td>بعرض سعر من المزوّد</td><td>حسب نوع النظام وطريقة الربط</td></tr>
 </tbody></table></div>
 <p class="sample">تقديرات أولية من أسعار الاشتراكات الشائعة، تُحدَّث بعروض أسعار رسمية قبل التشغيل.</p>
@@ -462,127 +610,217 @@ html{scroll-padding-top:72px;scroll-behavior:smooth}
 
 <!-- ============ 11 النموذج الأولي ============ -->
 <style>
-.proto{background:var(--night);color:var(--ivory);border-top:0}
-.proto .lead{color:#cfc9bd}.proto .num{color:#ffb39c}.proto .sample{color:#a9a397}
+.proto{background:var(--violet);color:var(--ivory);border-top:0}
+.proto .lead{color:var(--on-dark)}.proto .num{background:var(--night2);color:var(--lav)}.proto .sample{color:var(--on-dark2)}
 .proto h3{color:#fff}
-.board{background:#F7F4EE;color:var(--ink);border-radius:18px;margin-top:30px;overflow:hidden;box-shadow:0 30px 60px rgba(0,0,0,.35)}
+.board{background:var(--warm);color:var(--ink);border-radius:18px;margin-top:30px;overflow:hidden;box-shadow:0 30px 60px rgba(20,12,50,.4);display:grid;grid-template-columns:200px minmax(0,1fr)}
+.side{background:var(--night2);padding:18px 12px;display:flex;flex-direction:column;gap:4px}
+.side .mark{height:40px;width:auto;margin:0 6px 14px}
+.side span{display:flex;align-items:center;gap:10px;color:var(--on-dark);font-size:13.5px;padding:8px 10px;border-radius:10px}
+.side span .ico{width:18px;height:18px}
+.side span.on{background:var(--lav);color:var(--violet);font-weight:600}
+.side em{font-style:normal;margin-inline-start:auto;background:var(--lav);color:var(--violet);border-radius:999px;font-size:11px;padding:0 7px;font-weight:700}
+.bmain{min-width:0}
 .btop{display:flex;align-items:center;gap:14px;padding:14px 20px;background:#fff;border-bottom:1px solid var(--line);flex-wrap:wrap}
 .btop b{font-size:18px}.btop span{font-size:13px;color:var(--muted)}
-.btop .nw{margin-inline-start:auto;background:var(--night);color:#fff;border-radius:999px;padding:6px 14px;font-size:13px;font-weight:600}
+.btop .nw{margin-inline-start:auto;background:var(--violet);color:#fff;border-radius:999px;padding:6px 14px;font-size:13px;font-weight:600}
+.kp{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;padding:16px 16px 0}
+.kp div{background:var(--lav-l);border-radius:12px;padding:10px 12px}.kp b{display:block;font-size:24px;line-height:1.1;color:var(--violet)}.kp small{font-size:12.5px;color:var(--ink2)}
 .cols{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;padding:16px}
 .col h4{font-size:13.5px;color:var(--muted);font-weight:600;margin-bottom:10px}
 .tk{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px;margin-bottom:10px;font-size:13.5px;line-height:1.6}
 .tk b{display:block;font-size:14px;margin-bottom:4px}
 .tk .ch{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}
-.tk .ch i{font-style:normal;font-size:12px;background:#EFEAE1;border-radius:6px;padding:2px 8px}
-.tk .ai{color:var(--red-ink);font-weight:600;font-size:12.5px}
-.tk.hot{border-color:var(--red)}
-@media(max-width:900px){.cols{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:520px){.cols{grid-template-columns:1fr}}
+.tk .ch i{font-style:normal;font-size:12px;background:var(--lav-l);color:var(--violet);border-radius:6px;padding:2px 8px}
+.tk .ai{color:var(--violet);font-weight:600;font-size:12.5px;display:block;margin-top:4px}
+.tk .cm{display:flex;align-items:center;gap:4px;font-size:12px;color:var(--muted);margin-top:6px}.tk .cm .ico{width:15px;height:15px}
+.tk.hot{border-color:var(--lav);box-shadow:0 0 0 2px var(--lav-l)}
+.panes{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:12px;padding:0 16px 16px}
+.pane{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+.ph{display:flex;align-items:center;gap:8px;padding:10px 14px;border-bottom:1px solid var(--line);font-size:14px;font-weight:600;color:var(--violet)}.ph small{font-weight:400;color:var(--muted);margin-inline-start:auto;font-size:12px}
+.msgs{padding:12px 14px;display:grid;gap:8px;font-size:13.5px;line-height:1.65}
+.m{max-width:86%;border-radius:12px;padding:8px 12px;background:var(--warm)}.m small{display:block;font-size:11.5px;color:var(--muted)}
+.m.me{justify-self:end;background:var(--lav-l)}
+.m.sys{justify-self:center;max-width:100%;background:none;color:var(--violet);font-weight:600;font-size:12.5px;padding:2px}
+.m.sum{max-width:100%;background:#fff;border:1px dashed var(--lav);font-size:12.5px}
+.inbar{margin:auto 14px 12px;border:1px solid var(--line);border-radius:999px;padding:6px 8px 6px 14px;display:flex;align-items:center;gap:8px;color:var(--muted);font-size:13px}.inbar .ico{margin-inline-start:auto;width:30px;height:30px;padding:6px;border-radius:50%;background:var(--violet);color:#fff}
+.srch{margin:12px 14px 6px;display:flex;align-items:center;gap:8px;border:1px solid var(--line);border-radius:10px;padding:8px 12px;font-size:13.5px}.srch .ico{width:18px;height:18px;color:var(--muted)}
+.fch{display:flex;gap:6px;flex-wrap:wrap;padding:0 14px 8px}.fch i{font-style:normal;font-size:12px;border:1px solid var(--line);border-radius:999px;padding:1px 10px;color:var(--ink2)}.fch i.on{background:var(--violet);color:#fff;border-color:var(--violet)}
+.res{padding:0 14px 8px;display:grid;gap:8px}
+.res div{border:1px solid var(--line);border-radius:10px;padding:9px 12px;font-size:13px;line-height:1.55}.res b{display:block;font-size:13.5px}.res small{color:var(--muted)}
+.res .re{display:inline-block;margin-top:6px;background:var(--lav-l);color:var(--violet);font-weight:600;border-radius:8px;padding:2px 10px;font-size:12px}
+.pane .foot{font-size:12px;color:var(--muted);padding:0 14px 12px}
+@media(max-width:1000px){.board{grid-template-columns:1fr}.side{flex-direction:row;flex-wrap:wrap;align-items:center}.side .mark{margin:0 4px 0 10px}.side span{padding:6px 9px}.panes{grid-template-columns:1fr}}
+@media(max-width:900px){.cols{grid-template-columns:repeat(2,minmax(0,1fr))}.kp{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:520px){.cols{grid-template-columns:1fr}.side span:not(.on){display:none}}
 .designs{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,.62fr) minmax(0,1fr);gap:18px;margin-top:26px;align-items:start}
-.lbl{font-size:13px;color:#a9a397;margin-top:10px}
-.sc169{aspect-ratio:16/9;background:#0b0b0d;border:6px solid #2a2a2f;border-radius:14px;padding:5% 6%;display:flex;flex-direction:column;justify-content:space-between;position:relative;overflow:hidden}
-.sc169 .from{font-size:clamp(10px,1.1vw,13px);color:#a9a397}
+.lbl{font-size:13px;color:var(--on-dark2);margin-top:10px}
+.sc169{aspect-ratio:16/9;background:var(--violet) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' preserveAspectRatio='none'%3E%3Cg transform='matrix(-1 0 0 1 400 0)'%3E%3Cpath d='M0 300C190 300 335 235 400 30V300Z' fill='%23A99AE6' opacity='.42'/%3E%3Cpath d='M140 300C280 296 372 238 400 150V300Z' fill='%23E7E2FF' opacity='.4'/%3E%3C/g%3E%3C/svg%3E") no-repeat left bottom/62% 70%;border:6px solid #251B4A;border-radius:14px;padding:4.5% 6% 4%;display:flex;flex-direction:column;justify-content:space-between;position:relative;overflow:hidden}
+.sc169 .top{display:flex;justify-content:space-between;align-items:center}
+.sc169 .from{font-size:clamp(10px,1.1vw,13px);color:var(--on-dark)}
+.sc169 .top .mark{height:clamp(20px,2.6vw,34px);width:auto}
 .sc169 .hd{font-size:clamp(20px,2.9vw,38px);font-weight:700;line-height:1.25;color:#fff}
-.sc169 .sb{font-size:clamp(11px,1.3vw,16px);color:#d6d0c5;margin-top:8px}
-.sc169 .ft{display:flex;justify-content:space-between;align-items:center;font-size:clamp(10px,1.1vw,13px);color:#a9a397}
-.sc169 .mid{display:flex;justify-content:space-between;align-items:center;gap:5%}.sc169 .day{flex:none;font-size:clamp(34px,5.4vw,76px);font-weight:700;color:var(--red);line-height:1}
-.sc916{aspect-ratio:9/16;background:#0b0b0d;border:6px solid #2a2a2f;border-radius:14px;padding:12% 10%;display:flex;flex-direction:column;justify-content:space-between;text-align:center}
-.sc916 .c3{font-size:clamp(56px,7vw,84px);font-weight:700;color:var(--red);line-height:1}
+.sc169 .sb{font-size:clamp(11px,1.3vw,16px);color:var(--on-dark);margin-top:8px}
+.sc169 .ft{display:flex;justify-content:space-between;align-items:center;font-size:clamp(10px,1.1vw,13px);color:var(--violet);font-weight:600}
+.sc169 .ft span:first-child{background:#fff;border-radius:999px;padding:2px 12px}
+.sc169 .mid{display:flex;justify-content:space-between;align-items:center;gap:5%}.sc169 .day{flex:none;font-size:clamp(34px,5.4vw,76px);font-weight:700;color:#fff;line-height:1}
+.sc916{aspect-ratio:9/16;background:var(--violet) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' preserveAspectRatio='none'%3E%3Cpath d='M0 300C190 300 335 235 400 30V300Z' fill='%23A99AE6' opacity='.42'/%3E%3Cpath d='M140 300C280 296 372 238 400 150V300Z' fill='%23E7E2FF' opacity='.4'/%3E%3C/svg%3E") no-repeat bottom/100% 30%;border:6px solid #251B4A;border-radius:14px;padding:12% 10% 18%;display:flex;flex-direction:column;justify-content:space-between;text-align:center}
+.sc916 .mark{height:28px;width:auto;margin:0 auto}
+.sc916 .c3{font-size:clamp(56px,7vw,84px);font-weight:700;color:var(--lav);line-height:1}
 .sc916 .u{font-size:15px;color:#fff;font-weight:600}
-.sc916 .st{text-align:start;font-size:12.5px;color:#d6d0c5;line-height:1.9}
-.sc916 .st b{color:var(--red);margin-inline-end:6px}
-.portal{background:#fff;color:var(--ink);border-radius:14px;overflow:hidden;border:1px solid #2a2a2f}
-.portal .pt{background:#EFEAE1;padding:10px 16px;font-size:12.5px;color:var(--muted);display:flex;justify-content:space-between}
+.sc916 .u.org{font-size:12px;color:var(--on-dark);font-weight:400;margin-top:4px}
+.sc916 .st{text-align:start;font-size:12.5px;color:#fff;line-height:1.9;background:rgba(47,35,92,.75);border-radius:10px;padding:8px 10px}
+.sc916 .st b{color:var(--lav);margin-inline-end:6px}
+.portal{background:#fff;color:var(--ink);border-radius:14px;overflow:hidden;border:1px solid #251B4A}
+.portal .pt{background:var(--lav-l);padding:10px 16px;font-size:12.5px;color:var(--violet);display:flex;justify-content:space-between}
 .portal .pb{padding:18px}
-.portal .pb h4{font-size:19px;line-height:1.4;margin-bottom:8px}
+.portal .pb h4{font-size:19px;line-height:1.4;margin-bottom:8px;color:var(--violet)}
 .portal .pb p{font-size:14px;color:var(--ink2);line-height:1.75}
-.portal .chips{display:flex;gap:6px;margin:12px 0;flex-wrap:wrap}.portal .chips i{font-style:normal;font-size:12px;border:1px solid var(--line);border-radius:999px;padding:2px 10px}
-.portal .bt{display:inline-flex;align-items:center;min-height:40px;padding:0 16px;background:var(--night);color:#fff;border-radius:10px;font-size:14px;font-weight:600}
+.portal .chips{display:flex;gap:6px;margin:12px 0;flex-wrap:wrap}.portal .chips i{font-style:normal;font-size:12px;background:var(--lav-l);color:var(--violet);border-radius:999px;padding:2px 10px}
+.portal .bt{display:inline-flex;align-items:center;min-height:40px;padding:0 16px;background:var(--violet);color:#fff;border-radius:10px;font-size:14px;font-weight:600}
 .portal .ai{font-size:12px;color:var(--muted);margin-top:12px;border-top:1px dashed var(--line);padding-top:10px}
 @media(max-width:900px){.designs{grid-template-columns:1fr 1fr}.designs>div:first-child{grid-column:1/-1}}@media(max-width:560px){.designs{grid-template-columns:1fr}}
 .media{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.55fr) minmax(0,1fr);gap:18px;margin-top:26px;align-items:start}
 @media(max-width:900px){.media{grid-template-columns:1fr}}
-.info{background:#F7F4EE;color:var(--ink);border-radius:16px;padding:26px;aspect-ratio:4/5;display:flex;flex-direction:column}
-.info .it{font-size:26px;font-weight:700;line-height:1.25}.info .is{font-size:14px;color:var(--muted);margin-top:4px}
-.rows{margin-top:18px;display:grid;gap:16px;flex:1;align-content:center}
-.rw small{display:block;font-size:13.5px;font-weight:600;margin-bottom:6px}
-.br{display:flex;align-items:center;gap:10px;font-size:13px;margin:4px 0}
-.br i{display:block;height:14px;border-radius:999px;background:#C9C2B6}.br.a i{background:var(--red)}
-.br span{flex:none;width:68px;color:var(--muted)}.br{white-space:nowrap}
+.info{background:var(--warm);color:var(--ink);border-radius:16px;padding:22px;aspect-ratio:4/5;display:flex;flex-direction:column;position:relative;overflow:hidden}
+.info .ih{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}.info .ih .mark{height:30px;width:auto;flex:none}
+.info .it{font-size:26px;font-weight:700;line-height:1.25;color:var(--violet)}.info .is{font-size:14px;color:var(--muted);margin-top:4px}
+.rows{margin-top:14px;display:grid;gap:9px;flex:1;align-content:center}
+.rw{background:#fff;border-radius:12px;padding:7px 12px}
+.rw small{display:block;font-size:13px;font-weight:600;margin-bottom:2px}
+.br{display:flex;align-items:center;gap:10px;font-size:12.5px;margin:1px 0;line-height:1.6}
+.br i{display:block;height:12px;border-radius:999px;background:#D3CCEB}.br.a i{background:var(--violet)}.br.a{font-weight:600;color:var(--violet)}
+.br span{flex:none;width:68px;color:var(--muted);font-weight:400}.br{white-space:nowrap}
+.info .kc{display:grid;gap:10px;margin-top:16px;flex:1;align-content:center}
+.info .kc div{background:var(--lav-l);border-radius:14px;padding:12px 16px;display:flex;flex-direction:column;align-items:center;text-align:center;gap:2px;box-shadow:0 1px 0 rgba(59,44,110,.06)}
+.info .kc b{font-size:clamp(28px,3.2vw,38px);font-weight:700;color:var(--violet);line-height:1.1;white-space:nowrap;unicode-bidi:isolate}
+.info .kc span{font-size:14px;color:var(--ink2);line-height:1.5}
+.info .iflow{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:4px;margin-top:14px}
+.info .iflow span{display:flex;flex-direction:column;align-items:center;gap:4px;font-size:10.5px;color:var(--ink2);text-align:center}
+.info .iflow i{display:grid;place-items:center;width:32px;height:32px;border-radius:9px;background:var(--lav-l);color:var(--violet)}.info .iflow .ico{width:17px;height:17px}
 .info .if{font-size:12px;color:var(--muted);margin-top:12px}
-.vid{width:100%;aspect-ratio:9/16;border-radius:14px;border:6px solid #2a2a2f;background:#000;display:block;object-fit:cover}
-.aud{background:var(--night2);border:1px solid #2b2b31;border-radius:16px;padding:22px}
+.vid{width:100%;aspect-ratio:9/16;border-radius:14px;border:6px solid #251B4A;background:#000;display:block;object-fit:cover}
+.aud{background:var(--night2);border:1px solid var(--dline);border-radius:16px;padding:22px}
 .aud audio{width:100%;margin-top:14px}
-.aud .tr{font-size:14px;color:#d6d0c5;line-height:1.9;margin-top:14px}
-.aud .ds{font-size:12.5px;color:#a9a397;margin-top:12px}
+.aud .tr{font-size:14px;color:var(--on-dark);line-height:1.9;margin-top:14px}
+.aud .ds{font-size:12.5px;color:var(--on-dark2);margin-top:12px}
 </style>
 <section id="s11" class="proto"><div class="w">
-<div class="sh"><span class="num">العنصر 11</span><h2>النموذج الأولي</h2></div>
-<p class="lead">رحلة رسالة واحدة داخل مُلِمّ: تصل طلبًا، وتخرج ثلاث صيغ، ومعها إنفوجرافيك وفيديو وموجز صوتي.</p>
+<div class="sh"><span class="no" aria-label="العنصر 11">11</span><h2>النموذج الأولي</h2></div>
+<p class="lead">رحلة رسالة واحدة داخل مُلم: تصل طلبًا، ويُناقش في محادثته، وتخرج ثلاث صيغ، وتُحفظ في الذاكرة، ومعها إنفوجرافيك وفيديو وموجز صوتي.</p>
 <p class="sample">كل المحتوى في هذا القسم تجريبي بعناوين ومواعيد افتراضية، لأغراض النموذج.</p>
 
-<h3 style="margin-top:34px">لوحة مُلِمّ: من الطلب إلى النشر</h3>
-<div class="board" role="img" aria-label="لوحة تشغيل مُلِمّ بأربعة أعمدة: وارد، وقيد التحرير، وبانتظار الاعتماد، ومجدول">
-<div class="btop"><b>مُلِمّ<span class="dot"></span></b><span>لوحة التشغيل · عمادة شؤون الطلاب</span><span class="nw">+ طلب جديد</span></div>
+<h3 style="margin-top:34px">لوحة مُلم: الطلب، والمحادثة، والذاكرة</h3>
+<p class="sample" style="margin-top:6px">على مبادئ «واجهة المنصة» في الدليل: خلفيات فاتحة ومساحات مريحة، وبنفسجي عميق للتنقل، ولافندر لإبراز العناصر النشطة، ووضوح حالات الطلبات.</p>
+<div class="board" aria-label="نموذج لوحة تشغيل مُلم">
+<aside class="side"><svg class="mark" viewBox="60 20 880 440" role="img" aria-label="مُلم"><use href="#lg-sym"/><use href="#lg-word" style="color:#fff"/></svg><span class="on"><svg class="ico" aria-hidden="true"><use href="#i-home"/></svg>لوحة التشغيل</span><span><svg class="ico" aria-hidden="true"><use href="#i-req"/></svg>الطلبات</span><span><svg class="ico" aria-hidden="true"><use href="#i-chat"/></svg>المحادثات<em>2</em></span><span><svg class="ico" aria-hidden="true"><use href="#i-mem"/></svg>ذاكرة المحتوى</span><span><svg class="ico" aria-hidden="true"><use href="#i-ok"/></svg>الاعتمادات</span><span><svg class="ico" aria-hidden="true"><use href="#i-cal"/></svg>الجدولة والنشر</span><span><svg class="ico" aria-hidden="true"><use href="#i-kpi"/></svg>التقارير</span></aside>
+<div class="bmain">
+<div class="btop"><b>مرحبًا وفاء</b><span>لوحة التشغيل · عمادة شؤون الطلاب</span><span class="nw">+ طلب جديد</span></div>
+<div class="kp"><div><b>24</b><small>طلبًا هذا الشهر</small></div><div><b>12</b><small>قيد التنفيذ</small></div><div><b>3</b><small>بانتظار الاعتماد</small></div><div><b>2</b><small>محادثتان بانتظار ردك</small></div></div>
 <div class="cols">
 <div class="col"><h4>وارد · 2</h4>
-<div class="tk"><b>معرض الأندية الطلابية</b>عمادة شؤون الطلاب · فعالية<div class="ch"><i>شاشات</i><i>بوابة</i></div></div>
-<div class="tk"><b>تحديث البيانات قبل نهاية الشهر</b>عمادة شؤون الطلاب · خدمة<div class="ch"><i>بوابة</i></div><span class="ai">ينقصه: رابط الخدمة</span></div>
+<div class="tk"><b>معرض الأندية الطلابية</b>عمادة شؤون الطلاب · فعالية<div class="ch"><i>شاشات</i><i>بوابة</i></div><span class="ai">مساعد الطلب: اكتمل بعد سؤالين</span></div>
+<div class="tk"><b>تحديث البيانات قبل نهاية الشهر</b>عمادة شؤون الطلاب · خدمة<div class="ch"><i>بوابة</i></div><span class="ai">ينقصه: رابط الخدمة</span><span class="cm"><svg class="ico" aria-hidden="true"><use href="#i-chat"/></svg>1</span></div>
 </div>
 <div class="col"><h4>قيد التحرير · 1</h4>
-<div class="tk hot"><b>التسجيل المبكر يبدأ الأحد</b>الأصل: 64 كلمة<div class="ch"><i>16:9 ✓</i><i>9:16 ✓</i><i>بوابة ✓</i></div><span class="ai">3 صيغ مقترحة آليًا · بانتظار المحرر</span></div>
+<div class="tk hot"><b>التسجيل المبكر يبدأ الأحد</b>الأصل: 64 كلمة<div class="ch"><i>16:9 ✓</i><i>9:16 ✓</i><i>بوابة ✓</i></div><span class="ai">من الذاكرة: رسالة الفصل الأول</span><span class="cm"><svg class="ico" aria-hidden="true"><use href="#i-chat"/></svg>4</span></div>
 </div>
 <div class="col"><h4>بانتظار الاعتماد · 1</h4>
-<div class="tk"><b>سلامتك أولًا: مخارج الطوارئ</b>مراجعة لغوية ✓<div class="ch"><i>9:16</i></div><span class="ai">جولة تعديل 1 من 1</span></div>
+<div class="tk"><b>سلامتك أولًا: مخارج الطوارئ</b>مراجعة لغوية ✓<div class="ch"><i>9:16</i></div><span class="ai">جولة تعديل 1 من 1</span><span class="cm"><svg class="ico" aria-hidden="true"><use href="#i-chat"/></svg>2</span></div>
 </div>
 <div class="col"><h4>مجدول · 2</h4>
-<div class="tk"><b>مُلِمّ: رسالة واحدة في كل مكان</b>الأحد 8:00 · الدورة كاملة<div class="ch"><i>شاشات</i><i>بوابة</i></div></div>
-<div class="tk"><b>موجز مُلِمّ الأسبوعي</b>الخميس 12:00<div class="ch"><i>صوت</i><i>بوابة</i></div></div>
+<div class="tk"><b>مُلم: رسالة واحدة في كل مكان</b>الأحد 8:00 · الدورة كاملة<div class="ch"><i>شاشات</i><i>بوابة</i></div></div>
+<div class="tk"><b>موجز مُلم الأسبوعي</b>الخميس 12:00<div class="ch"><i>صوت</i><i>بوابة</i></div></div>
+</div>
+</div>
+<div class="panes">
+<div class="pane"><div class="ph"><svg class="ico" aria-hidden="true"><use href="#i-chat"/></svg>محادثة الطلب · التسجيل المبكر يبدأ الأحد<small>4 رسائل</small></div>
+<div class="msgs">
+<div class="m"><small>عمادة شؤون الطلاب · 9:10</small>نحتاج ذكر أن الأولوية للطلاب المتوقع تخرجهم.</div>
+<div class="m me"><small>المحرر · 9:24</small>أضفتها في ملخص البوابة. الشاشة لا تتسع لها، هل تكفي البوابة؟</div>
+<div class="m"><small>عمادة شؤون الطلاب · 9:31</small>تكفي. اعتمدوا الصيغ.</div>
+<div class="m sum"><b>ملخص آلي:</b> أُضيفت أولوية المتوقع تخرجهم إلى البوابة فقط، ووافقت العمادة. جولة تعديل واحدة.</div>
+<div class="m sys">✓ اعتمدت العمادة الصيغ الثلاث · 9:32</div>
+</div>
+<div class="inbar">اكتب ردًا، يصل إشعاره بالبريد…<svg class="ico" aria-hidden="true"><use href="#i-send"/></svg></div>
+</div>
+<div class="pane"><div class="ph"><svg class="ico" aria-hidden="true"><use href="#i-mem"/></svg>ذاكرة المحتوى<small>تُحفظ الرسالة عند اعتمادها</small></div>
+<div class="srch"><svg class="ico" aria-hidden="true"><use href="#i-search"/></svg>التسجيل المبكر</div>
+<div class="fch"><i class="on">الكل</i><i>مواعيد</i><i>عمادة شؤون الطلاب</i><i>2026</i></div>
+<div class="res">
+<div><b>التسجيل المبكر للفصل الأول</b><small>معتمد · أغسطس 2026 · 3 صيغ</small><br><span class="re">إعادة الاستخدام</span></div>
+<div><b>التسجيل المبكر للفصل الصيفي</b><small>معتمد · مايو 2026 · 3 صيغ</small></div>
+<div><b>آخر موعد للحذف والإضافة</b><small>معتمد · سبتمبر 2026 · صيغتان</small></div>
+</div>
+<p class="foot">بلا بيانات شخصية. يحدّث المحرر التواريخ قبل إعادة النشر.</p>
+</div>
 </div>
 </div>
 </div>
 
 <h3 style="margin-top:44px">ثلاثة تصاميم: رسالة واحدة بثلاث صيغ</h3>
 <div class="designs">
-<div><div class="sc169"><div class="from">عمادة شؤون الطلاب</div><div class="mid"><div><div class="hd">التسجيل المبكر<br>للفصل الثاني يبدأ</div><div class="sb">من 8 صباحًا عبر البوابة الداخلية</div></div><div class="day">الأحد</div></div><div class="ft"><span>البوابة ← الخدمات ← التسجيل</span><span>مُلِمّ<span class="dot"></span></span></div></div><p class="lbl">التصميم 1 · شاشة أفقية 16:9 للمداخل وصالات الانتظار</p></div>
-<div><div class="sc916"><div class="u">عمادة شؤون الطلاب</div><div><div class="c3">3</div><div class="u" style="margin-top:6px">أيام على التسجيل المبكر</div></div><div class="st"><b>1</b>ادخل البوابة<br><b>2</b>الخدمات ← التسجيل<br><b>3</b>اختر موادك</div></div><p class="lbl">التصميم 2 · شاشة عمودية 9:16 للممرات والمصاعد</p></div>
+<div><div class="sc169"><div class="top"><div class="from">عمادة شؤون الطلاب</div><svg class="mark" viewBox="60 20 880 440" role="img" aria-label="مُلم"><use href="#lg-sym"/><use href="#lg-word" style="color:#fff"/></svg></div><div class="mid"><div><div class="hd">التسجيل المبكر<br>للفصل الثاني يبدأ</div><div class="sb">من 8 صباحًا عبر البوابة الداخلية</div></div><div class="day">الأحد</div></div><div class="ft"><span>البوابة ← الخدمات ← التسجيل</span><span></span></div></div><p class="lbl">التصميم 1 · شاشة أفقية 16:9 للمداخل وصالات الانتظار</p></div>
+<div><div class="sc916"><div><svg class="mark" viewBox="60 20 880 440" role="img" aria-label="مُلم"><use href="#lg-sym"/><use href="#lg-word" style="color:#fff"/></svg><div class="u org">عمادة شؤون الطلاب</div></div><div><div class="c3">3</div><div class="u" style="margin-top:6px">أيام على التسجيل المبكر</div></div><div class="st"><b>1</b>ادخل البوابة<br><b>2</b>الخدمات ← التسجيل<br><b>3</b>اختر موادك</div></div><p class="lbl">التصميم 2 · شاشة عمودية 9:16 للممرات والمصاعد</p></div>
 <div><div class="portal"><div class="pt"><span>البوابة الداخلية · أخبار</span><span>منذ ساعة</span></div><div class="pb"><h4>التسجيل المبكر للفصل الثاني يبدأ الأحد</h4><p>تفتح عمادة شؤون الطلاب التسجيل المبكر يوم الأحد من الساعة 8 صباحًا عبر البوابة الداخلية. يُنصح بمراجعة الخطة الدراسية قبل الموعد، والتواصل مع المرشد الأكاديمي عند الحاجة.</p><div class="chips"><i>طلاب</i><i>مواعيد</i><i>ينتهي: الخميس</i></div><span class="bt">التفاصيل والرابط</span><p class="ai">صيغ الملخص بمساعدة الذكاء الاصطناعي، وراجعه المحرر.</p></div></div><p class="lbl">التصميم 3 · بطاقة البوابة الداخلية للموظفين</p></div>
 </div>
 
 <h3 style="margin-top:44px">إنفوجرافيك، وفيديو، وموجز صوتي</h3>
 <div class="media">
 <div><div class="info">
-<div class="it">رحلة رسالة واحدة</div><div class="is">قبل مُلِمّ وبعدها · المستهدف في التجربة</div>
-<div class="rows">
-<div class="rw"><small>الزمن من الطلب إلى النشر</small><div class="br"><span>اليوم</span><i style="width:72%"></i>3 أيام</div><div class="br a"><span>مع مُلِمّ</span><i style="width:24%"></i>يوم</div></div>
-<div class="rw"><small>النسخ اليدوية للرسالة</small><div class="br"><span>اليوم</span><i style="width:72%"></i>5</div><div class="br a"><span>مع مُلِمّ</span><i style="width:14%"></i>1</div></div>
-<div class="rw"><small>جولات التعديل</small><div class="br"><span>اليوم</span><i style="width:58%"></i>2</div><div class="br a"><span>مع مُلِمّ</span><i style="width:29%"></i>1</div></div>
-<div class="rw"><small>قنوات استقبال الطلب</small><div class="br"><span>اليوم</span><i style="width:66%"></i>3</div><div class="br a"><span>مع مُلِمّ</span><i style="width:22%"></i>1</div></div>
+<div class="ih"><div><div class="it">رحلة رسالة واحدة</div><div class="is">مستهدفات المشروع، وليست نتائج محققة</div></div><svg class="mark" viewBox="640 60 292 400" aria-hidden="true"><use href="#lg-sym"/></svg></div>
+<div class="kc">
+<div><b dir="rtl">3 ← 1</b><span>أيام من الطلب إلى النشر</span></div>
+<div><b dir="rtl">5 ← 1</b><span>نسخ يدوية للرسالة</span></div>
+<div><b dir="rtl">+20</b><span>نقطة مئوية في تذكّر الرسالة</span></div>
 </div>
-<div class="if">المصدر: واقع جهة التطبيق، ومستهدفات المرحلة التجريبية · مُلِمّ.</div>
-</div><p class="lbl">الإنفوجرافيك · 4:5 من اليمين لليسار</p></div>
-<div><video class="vid" src="mulim_video.mp4" poster="mulim_poster.jpg" controls muted playsinline preload="metadata"></video><p class="lbl">الفيديو · طباعة حركية 9:16، 15 ثانية</p></div>
-<div><div class="aud"><h3>موجز مُلِمّ الأسبوعي</h3><audio src="mulim_audio.mp3" controls preload="none"></audio>
-<p class="tr">أهلًا بكم في موجز مُلِمّ الأسبوعي. ثلاثة أخبار تهمّك هذا الأسبوع. أولًا: يبدأ التسجيل المبكر للفصل الدراسي الثاني يوم الأحد. ثانيًا: معرض الأندية الطلابية يوم الثلاثاء في البهو الرئيسي. ثالثًا: حدّث بياناتك في البوابة الداخلية قبل نهاية الشهر. التفاصيل على البوابة الداخلية وعلى شاشات الجامعة. مُلِمّ: رسالة واحدة، في كل مكان.</p>
+<div class="iflow" aria-label="مراحل الرسالة"><span><i><svg class="ico" aria-hidden="true"><use href="#i-req"/></svg></i>الطلب</span><span><i><svg class="ico" aria-hidden="true"><use href="#i-edit"/></svg></i>التحرير</span><span><i><svg class="ico" aria-hidden="true"><use href="#i-adapt"/></svg></i>التكييف</span><span><i><svg class="ico" aria-hidden="true"><use href="#i-ok"/></svg></i>الاعتماد</span><span><i><svg class="ico" aria-hidden="true"><use href="#i-cal"/></svg></i>النشر</span><span><i><svg class="ico" aria-hidden="true"><use href="#i-kpi"/></svg></i>القياس</span></div>
+<div class="if">من واقع جهة التطبيق إلى مستهدف التجربة · مُلم</div>
+</div><p class="lbl">الإنفوجرافيك · 4:5 من اليمين لليسار، على قالب دليل الهوية</p></div>
+<div><video class="vid" src="mulim_video.mp4" poster="mulim_poster.jpg" controls muted playsinline preload="metadata"></video><img class="ponly vidp" src="mulim_poster.jpg" alt="لقطة من الفيديو" width="720" height="1280"><p class="ponly lbl">شاهد الفيديو كاملًا على الموقع: <bdi dir="ltr">malmosalm-art.github.io/mulim</bdi></p><p class="lbl">الفيديو · طباعة حركية 9:16، 21 ثانية</p></div>
+<div><div class="aud"><h3>موجز مُلم الأسبوعي</h3><audio src="mulim_audio.mp3" controls preload="none"></audio>
+<p class="tr">أهلًا بكم في موجز مُلم الأسبوعي. ثلاثة أخبار تهمّك هذا الأسبوع. أولًا: يبدأ التسجيل المبكر للفصل الدراسي الثاني يوم الأحد. ثانيًا: معرض الأندية الطلابية يوم الثلاثاء في البهو الرئيسي. ثالثًا: حدّث بياناتك في البوابة الداخلية قبل نهاية الشهر. التفاصيل على البوابة الداخلية وعلى شاشات الجامعة. مُلم: رسالة واحدة، في كل مكان.</p>
 <p class="ds">صوت مولّد بالذكاء الاصطناعي، ونصه كتبه الفريق وراجعه. 45 ثانية.</p></div><p class="lbl">المحتوى الصوتي · موجز للبوابة</p></div>
 </div>
 </div></section>
 
 <!-- ============ صدى الفكرة ============ -->
 <style>
-.echo{background:var(--ivory)}
+.echo{background:var(--lav-l)}
 .echo .three .box{background:#fff}
 .src{font-size:13px;color:var(--muted);margin-top:16px}.src a{color:var(--red-ink)}
 </style>
 <section id="echo" class="echo"><div class="w">
 <h2>صدى الفكرة</h2>
-<p class="lead">مُلِمّ تطبيق عملي لتوجه وطني معلن: أن يكون الذكاء الاصطناعي أداة يومية تخدم العمل المؤسسي، بضوابط مسؤولة.</p>
+<p class="lead">مُلم تطبيق عملي لتوجه وطني معلن: أن يكون الذكاء الاصطناعي أداة يومية تخدم العمل المؤسسي، بضوابط مسؤولة.</p>
 <div class="three">
-<div class="box"><h3>عام الذكاء الاصطناعي 2026</h3><p>أقرّ مجلس الوزراء تسمية 2026 عامًا للذكاء الاصطناعي، وتنفذه سدايا مع الجهات الحكومية والخاصة وغير الربحية. ومُلِمّ توظّف الذكاء الاصطناعي في الاتصال المؤسسي اليومي.</p></div>
+<div class="box"><h3>عام الذكاء الاصطناعي 2026</h3><p>أقرّ مجلس الوزراء تسمية 2026 عامًا للذكاء الاصطناعي، وتنفذه سدايا مع الجهات الحكومية والخاصة وغير الربحية. ومُلم توظّف الذكاء الاصطناعي في الاتصال المؤسسي اليومي.</p></div>
 <div class="box"><h3>رؤية المملكة 2030</h3><p>تتقاطع مع مستهدفات التحول الرقمي ورفع كفاءة العمل المؤسسي: وقت أقل في التكرار، وقرارات اتصال مبنية على بيانات.</p></div>
-<div class="box"><h3>مبادئ الذكاء الاصطناعي في الإعلام</h3><p>سياسات مُلِمّ مبنية على الشفافية والإفصاح، والتحقق، والخصوصية، والمساءلة البشرية.</p></div>
+<div class="box"><h3>مبادئ الذكاء الاصطناعي في الإعلام</h3><p>سياسات مُلم مبنية على الشفافية والإفصاح، والتحقق، والخصوصية، والمساءلة البشرية.</p></div>
 </div>
 <p class="src">المصدر: <a href="https://saudipedia.com/%D8%B9%D8%A7%D9%85-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-2026">الموسوعة السعودية: عام الذكاء الاصطناعي 2026</a></p>
+</div></section>
+
+<!-- ============ ملفات التسليم ============ -->
+<style>
+.files{background:var(--violet);color:#fff}.files h2{color:#fff}.files .lead{color:var(--on-dark)}
+.fl{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:26px}
+.fl a{display:flex;flex-direction:column;gap:6px;background:var(--night2);border:1px solid var(--dline);border-radius:16px;padding:18px;color:#fff;text-decoration:none;min-height:44px}
+.fl a:hover,.fl a:focus-visible{border-color:var(--lav);outline:none}
+.fl b{font-size:16.5px}.fl small{font-size:13px;color:var(--on-dark2)}.fl .tile{background:var(--lav-l);margin-bottom:6px}
+.fq{display:flex;align-items:center;gap:18px;margin-top:22px;background:var(--night2);border:1px solid var(--dline);border-radius:16px;padding:14px 18px}
+.fq .qr{width:96px;height:96px;background:#fff;border-radius:10px;padding:6px;flex:none}.fq p{color:var(--on-dark);font-size:15px}.fq b{color:#fff}
+@media(max-width:900px){.fl{grid-template-columns:1fr 1fr}}@media(max-width:480px){.fl{grid-template-columns:1fr}}
+</style>
+<section id="files" class="files"><div class="w">
+<h2>ملفات التسليم</h2>
+<p class="lead">حزمة التسليم النهائية كما في دليل المشروع: صفحة الويب التعريفية، والعرض التقديمي في خمس شرائح وثلاث دقائق.</p>
+<div class="fl">
+<a href="Mulim_Project.pdf" target="_blank" rel="noopener"><span class="tile"><svg class="ico" aria-hidden="true"><use href="#i-req"/></svg></span><b>صفحة المشروع · PDF</b><small>العناصر الـ11 وأبرز عناصر التميز، للطباعة والأرشفة</small></a>
+<a href="https://malmosalm-art.github.io/mulim/Mulim_Presentation.pptx" target="_blank" rel="noopener"><span class="tile"><svg class="ico" aria-hidden="true"><use href="#i-adapt"/></svg></span><b>العرض التقديمي · PowerPoint</b><small>خمس شرائح، مع سكربت ثلاث دقائق في ملاحظات المتحدث</small></a>
+<a href="Mulim_Presentation.pdf" target="_blank" rel="noopener"><span class="tile"><svg class="ico" aria-hidden="true"><use href="#i-ok"/></svg></span><b>العرض التقديمي · PDF</b><small>نسخة احتياطية تُفتح على أي جهاز</small></a>
+<a href="MULIM_Brand_Guidelines.pdf" target="_blank" rel="noopener"><span class="tile"><svg class="ico" aria-hidden="true"><use href="#i-edit"/></svg></span><b>دليل الهوية البصرية · PDF</b><small>17 صفحة، تصميم وفاء العريفي</small></a>
+</div>
+<div class="fq"><svg class="qr" viewBox="0 0 31 31" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="رمز QR لرابط الموقع"><path fill="#3B2C6E" d="M1,1H2V2H1zM2,1H3V2H2zM3,1H4V2H3zM4,1H5V2H4zM5,1H6V2H5zM6,1H7V2H6zM7,1H8V2H7zM9,1H10V2H9zM11,1H12V2H11zM13,1H14V2H13zM15,1H16V2H15zM18,1H19V2H18zM19,1H20V2H19zM23,1H24V2H23zM24,1H25V2H24zM25,1H26V2H25zM26,1H27V2H26zM27,1H28V2H27zM28,1H29V2H28zM29,1H30V2H29zM1,2H2V3H1zM7,2H8V3H7zM11,2H12V3H11zM12,2H13V3H12zM13,2H14V3H13zM15,2H16V3H15zM17,2H18V3H17zM18,2H19V3H18zM19,2H20V3H19zM23,2H24V3H23zM29,2H30V3H29zM1,3H2V4H1zM3,3H4V4H3zM4,3H5V4H4zM5,3H6V4H5zM7,3H8V4H7zM9,3H10V4H9zM11,3H12V4H11zM13,3H14V4H13zM14,3H15V4H14zM16,3H17V4H16zM17,3H18V4H17zM18,3H19V4H18zM23,3H24V4H23zM25,3H26V4H25zM26,3H27V4H26zM27,3H28V4H27zM29,3H30V4H29zM1,4H2V5H1zM3,4H4V5H3zM4,4H5V5H4zM5,4H6V5H5zM7,4H8V5H7zM10,4H11V5H10zM11,4H12V5H11zM12,4H13V5H12zM14,4H15V5H14zM16,4H17V5H16zM18,4H19V5H18zM19,4H20V5H19zM20,4H21V5H20zM23,4H24V5H23zM25,4H26V5H25zM26,4H27V5H26zM27,4H28V5H27zM29,4H30V5H29zM1,5H2V6H1zM3,5H4V6H3zM4,5H5V6H4zM5,5H6V6H5zM7,5H8V6H7zM11,5H12V6H11zM12,5H13V6H12zM13,5H14V6H13zM15,5H16V6H15zM19,5H20V6H19zM21,5H22V6H21zM23,5H24V6H23zM25,5H26V6H25zM26,5H27V6H26zM27,5H28V6H27zM29,5H30V6H29zM1,6H2V7H1zM7,6H8V7H7zM9,6H10V7H9zM10,6H11V7H10zM12,6H13V7H12zM14,6H15V7H14zM15,6H16V7H15zM23,6H24V7H23zM29,6H30V7H29zM1,7H2V8H1zM2,7H3V8H2zM3,7H4V8H3zM4,7H5V8H4zM5,7H6V8H5zM6,7H7V8H6zM7,7H8V8H7zM9,7H10V8H9zM11,7H12V8H11zM13,7H14V8H13zM15,7H16V8H15zM17,7H18V8H17zM19,7H20V8H19zM21,7H22V8H21zM23,7H24V8H23zM24,7H25V8H24zM25,7H26V8H25zM26,7H27V8H26zM27,7H28V8H27zM28,7H29V8H28zM29,7H30V8H29zM10,8H11V9H10zM11,8H12V9H11zM13,8H14V9H13zM15,8H16V9H15zM17,8H18V9H17zM19,8H20V9H19zM21,8H22V9H21zM1,9H2V10H1zM3,9H4V10H3zM7,9H8V10H7zM8,9H9V10H8zM10,9H11V10H10zM12,9H13V10H12zM13,9H14V10H13zM14,9H15V10H14zM15,9H16V10H15zM17,9H18V10H17zM20,9H21V10H20zM24,9H25V10H24zM27,9H28V10H27zM29,9H30V10H29zM1,10H2V11H1zM2,10H3V11H2zM6,10H7V11H6zM9,10H10V11H9zM10,10H11V11H10zM11,10H12V11H11zM13,10H14V11H13zM14,10H15V11H14zM16,10H17V11H16zM17,10H18V11H17zM19,10H20V11H19zM20,10H21V11H20zM21,10H22V11H21zM23,10H24V11H23zM24,10H25V11H24zM28,10H29V11H28zM29,10H30V11H29zM2,11H3V12H2zM3,11H4V12H3zM5,11H6V12H5zM6,11H7V12H6zM7,11H8V12H7zM8,11H9V12H8zM13,11H14V12H13zM16,11H17V12H16zM18,11H19V12H18zM20,11H21V12H20zM21,11H22V12H21zM25,11H26V12H25zM26,11H27V12H26zM27,11H28V12H27zM29,11H30V12H29zM3,12H4V13H3zM5,12H6V13H5zM8,12H9V13H8zM10,12H11V13H10zM11,12H12V13H11zM12,12H13V13H12zM14,12H15V13H14zM17,12H18V13H17zM20,12H21V13H20zM22,12H23V13H22zM23,12H24V13H23zM24,12H25V13H24zM25,12H26V13H25zM26,12H27V13H26zM1,13H2V14H1zM2,13H3V14H2zM3,13H4V14H3zM4,13H5V14H4zM5,13H6V14H5zM7,13H8V14H7zM8,13H9V14H8zM9,13H10V14H9zM11,13H12V14H11zM12,13H13V14H12zM13,13H14V14H13zM14,13H15V14H14zM16,13H17V14H16zM20,13H21V14H20zM23,13H24V14H23zM24,13H25V14H24zM29,13H30V14H29zM1,14H2V15H1zM2,14H3V15H2zM6,14H7V15H6zM10,14H11V15H10zM12,14H13V15H12zM16,14H17V15H16zM17,14H18V15H17zM18,14H19V15H18zM20,14H21V15H20zM21,14H22V15H21zM22,14H23V15H22zM23,14H24V15H23zM24,14H25V15H24zM28,14H29V15H28zM29,14H30V15H29zM4,15H5V16H4zM5,15H6V16H5zM7,15H8V16H7zM9,15H10V16H9zM10,15H11V16H10zM11,15H12V16H11zM13,15H14V16H13zM14,15H15V16H14zM15,15H16V16H15zM16,15H17V16H16zM18,15H19V16H18zM19,15H20V16H19zM20,15H21V16H20zM22,15H23V16H22zM23,15H24V16H23zM24,15H25V16H24zM25,15H26V16H25zM29,15H30V16H29zM2,16H3V17H2zM3,16H4V17H3zM5,16H6V17H5zM8,16H9V17H8zM9,16H10V17H9zM11,16H12V17H11zM12,16H13V17H12zM15,16H16V17H15zM17,16H18V17H17zM22,16H23V17H22zM23,16H24V17H23zM24,16H25V17H24zM25,16H26V17H25zM1,17H2V18H1zM2,17H3V18H2zM3,17H4V18H3zM5,17H6V18H5zM7,17H8V18H7zM8,17H9V18H8zM9,17H10V18H9zM12,17H13V18H12zM14,17H15V18H14zM15,17H16V18H15zM17,17H18V18H17zM20,17H21V18H20zM21,17H22V18H21zM23,17H24V18H23zM24,17H25V18H24zM29,17H30V18H29zM2,18H3V19H2zM3,18H4V19H3zM5,18H6V19H5zM11,18H12V19H11zM13,18H14V19H13zM14,18H15V19H14zM15,18H16V19H15zM16,18H17V19H16zM17,18H18V19H17zM19,18H20V19H19zM20,18H21V19H20zM21,18H22V19H21zM23,18H24V19H23zM24,18H25V19H24zM27,18H28V19H27zM28,18H29V19H28zM29,18H30V19H29zM1,19H2V20H1zM2,19H3V20H2zM5,19H6V20H5zM7,19H8V20H7zM8,19H9V20H8zM10,19H11V20H10zM11,19H12V20H11zM16,19H17V20H16zM18,19H19V20H18zM20,19H21V20H20zM22,19H23V20H22zM23,19H24V20H23zM25,19H26V20H25zM26,19H27V20H26zM29,19H30V20H29zM3,20H4V21H3zM4,20H5V21H4zM5,20H6V21H5zM6,20H7V21H6zM10,20H11V21H10zM11,20H12V21H11zM14,20H15V21H14zM16,20H17V21H16zM17,20H18V21H17zM19,20H20V21H19zM21,20H22V21H21zM22,20H23V21H22zM1,21H2V22H1zM2,21H3V22H2zM3,21H4V22H3zM5,21H6V22H5zM7,21H8V22H7zM8,21H9V22H8zM9,21H10V22H9zM10,21H11V22H10zM11,21H12V22H11zM12,21H13V22H12zM13,21H14V22H13zM14,21H15V22H14zM17,21H18V22H17zM21,21H22V22H21zM22,21H23V22H22zM23,21H24V22H23zM24,21H25V22H24zM25,21H26V22H25zM26,21H27V22H26zM28,21H29V22H28zM9,22H10V23H9zM11,22H12V23H11zM12,22H13V23H12zM16,22H17V23H16zM21,22H22V23H21zM25,22H26V23H25zM26,22H27V23H26zM27,22H28V23H27zM29,22H30V23H29zM1,23H2V24H1zM2,23H3V24H2zM3,23H4V24H3zM4,23H5V24H4zM5,23H6V24H5zM6,23H7V24H6zM7,23H8V24H7zM9,23H10V24H9zM10,23H11V24H10zM12,23H13V24H12zM14,23H15V24H14zM15,23H16V24H15zM16,23H17V24H16zM19,23H20V24H19zM21,23H22V24H21zM23,23H24V24H23zM25,23H26V24H25zM29,23H30V24H29zM1,24H2V25H1zM7,24H8V25H7zM10,24H11V25H10zM13,24H14V25H13zM15,24H16V25H15zM16,24H17V25H16zM17,24H18V25H17zM21,24H22V25H21zM25,24H26V25H25zM29,24H30V25H29zM1,25H2V26H1zM3,25H4V26H3zM4,25H5V26H4zM5,25H6V26H5zM7,25H8V26H7zM11,25H12V26H11zM12,25H13V26H12zM14,25H15V26H14zM15,25H16V26H15zM17,25H18V26H17zM19,25H20V26H19zM20,25H21V26H20zM21,25H22V26H21zM22,25H23V26H22zM23,25H24V26H23zM24,25H25V26H24zM25,25H26V26H25zM26,25H27V26H26zM29,25H30V26H29zM1,26H2V27H1zM3,26H4V27H3zM4,26H5V27H4zM5,26H6V27H5zM7,26H8V27H7zM11,26H12V27H11zM13,26H14V27H13zM15,26H16V27H15zM16,26H17V27H16zM17,26H18V27H17zM18,26H19V27H18zM20,26H21V27H20zM22,26H23V27H22zM25,26H26V27H25zM26,26H27V27H26zM27,26H28V27H27zM29,26H30V27H29zM1,27H2V28H1zM3,27H4V28H3zM4,27H5V28H4zM5,27H6V28H5zM7,27H8V28H7zM9,27H10V28H9zM16,27H17V28H16zM22,27H23V28H22zM25,27H26V28H25zM28,27H29V28H28zM29,27H30V28H29zM1,28H2V29H1zM7,28H8V29H7zM12,28H13V29H12zM14,28H15V29H14zM15,28H16V29H15zM21,28H22V29H21zM22,28H23V29H22zM23,28H24V29H23zM24,28H25V29H24zM26,28H27V29H26zM1,29H2V30H1zM2,29H3V30H2zM3,29H4V30H3zM4,29H5V30H4zM5,29H6V30H5zM6,29H7V30H6zM7,29H8V30H7zM9,29H10V30H9zM11,29H12V30H11zM13,29H14V30H13zM14,29H15V30H14zM15,29H16V30H15zM17,29H18V30H17zM21,29H22V30H21zM22,29H23V30H22zM23,29H24V30H23zM26,29H27V30H26zM29,29H30V30H29z"  fill-opacity="1" fill-rule="nonzero" stroke="none"/></svg><p>رابط الموقع للجنة التقييم<br><b dir="ltr">https://malmosalm-art.github.io/mulim/</b></p></div>
 </div></section>
 
 <!-- ============ الفريق ============ -->
@@ -592,9 +830,9 @@ html{scroll-padding-top:72px;scroll-behavior:smooth}
 .team b{display:block;font-size:18px}.team small{display:block;color:var(--red-ink);font-weight:600;font-size:13px;margin:2px 0 8px}
 .team p{font-size:14.5px;color:var(--ink2);line-height:1.7}
 @media(max-width:900px){.team{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:520px){.team{grid-template-columns:1fr}}
-footer{background:var(--night);color:#a9a397;padding:34px 0;font-size:14px}
+footer{background:var(--violet);color:var(--on-dark);padding:34px 0;font-size:14px}
 footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:center}
-footer b{color:var(--ivory);font-size:22px}
+footer b .mark{height:44px;width:auto}
 </style>
 <section id="team"><div class="w">
 <h2>الفريق</h2>
@@ -603,10 +841,10 @@ footer b{color:var(--ivory);font-size:22px}
 <div><b>معاذ المسلم</b><small>قائد المجموعة</small><p>التحدي ومؤشرات الأداء، والنموذج الأولي، والفيديو.</p></div>
 <div><b>رنا القريشي</b><small>الفكرة والجمهور</small><p>الفكرة والرسالة، والفئات المستهدفة، والسياسات التحريرية، والميزانية.</p></div>
 <div><b>رجاء سعيد</b><small>المحتوى والذكاء الاصطناعي</small><p>استراتيجية المحتوى، وخطة الإطلاق، ومجالات الذكاء الاصطناعي، والاستبانة.</p></div>
-<div><b>وفاء العريفي</b><small>الهوية والتصميم</small><p>الهوية البصرية، والتصاميم، والإنفوجرافيك.</p></div>
+<div><b>وفاء العريفي</b><small>الهوية والتصميم</small><p>الهوية البصرية ودليلها، والتصاميم، والإنفوجرافيك.</p></div>
 </div>
 </div></section>
-<footer><div class="w"><b>مُلِمّ<span class="dot"></span></b><span>مشروع تخرج · زمالة الإعلام الرقمي 2026، النسخة الثانية · التسليم 21 ديسمبر 2026</span></div></footer>
+<footer><div class="w"><b><svg class="mark" viewBox="60 20 880 440" role="img" aria-label="مُلم MULIM"><use href="#lg-sym"/><use href="#lg-word" style="color:#fff"/></svg></b><span>مشروع تخرج · زمالة الإعلام الرقمي 2026، النسخة الثانية · التسليم 21 ديسمبر 2026</span></div></footer>
 
 <script>
 {
@@ -634,7 +872,7 @@ function render(d){
  const tg=$("o_tags");tg.textContent="";A(p.tags).slice(0,4).forEach(x=>{const i=document.createElement("i");i.textContent=S(x);tg.append(i)});
  meta($("m3"),wc(p.summary),40);
  list($("o_alt"),A(d.alternatives).slice(0,3),(li,x)=>li.textContent=S(x));
- list($("o_proof"),A(d.proofing).slice(0,4),(li,x)=>{const o=document.createElement("s");o.textContent=S(x&&x.original);li.append(o," ← ",S(x&&x.fix));if(S(x&&x.why)){const w=document.createElement("div");w.style.color="#a9a397";w.style.fontSize="12.5px";w.textContent=S(x.why);li.append(w)}});
+ list($("o_proof"),A(d.proofing).slice(0,4),(li,x)=>{const o=document.createElement("s");o.textContent=S(x&&x.original);li.append(o," ← ",S(x&&x.fix));if(S(x&&x.why)){const w=document.createElement("div");w.style.color="var(--on-dark2)";w.style.fontSize="12.5px";w.textContent=S(x.why);li.append(w)}});
  list($("o_miss"),A(d.missing).slice(0,4),(li,x)=>li.textContent=S(x));
  document.querySelectorAll(".ap[data-k]").forEach(b=>{b.classList.remove("on");b.textContent=b.dataset.k==="1"?"اعتماد المحرر":"اعتماد"});
 }
@@ -668,7 +906,7 @@ let sample=null,ctl=null;
  if(!window.claude||!window.claude.use)return;
  try{sample=await window.claude.use("sample")}catch(e){sample=null}
  if(!sample)return;
- $("go").disabled=false;$("st").textContent="المحرّك جاهز. عدّل الرسالة أو اتركها، ثم اضغط «حوّل إلى ثلاث صيغ».";
+ $("go").disabled=false;$("st").textContent="المحرّك جاهز. عدّل الرسالة أو اتركها، ثم اضغط «حوّل إلى ثلاث صيغ».";$("ask").disabled=false;$("ast").textContent="المساعد جاهز. اكتب طلبك أو سؤالك، أو جرّب الأزرار.";
 })();
 $("go").addEventListener("click",async()=>{
  if(!sample)return;
@@ -687,6 +925,53 @@ $("go").addEventListener("click",async()=>{
  }finally{$("go").disabled=!sample;$("stop").hidden=true}
 });
 $("stop").addEventListener("click",()=>ctl&&ctl.abort());
+/* ===== مساعد الطلب ===== */
+const AEX={
+"نبغى إعلان عن معرض الأندية الطلابية على الشاشات":{kind:"request",reply:"طلبك واضح، وينقصه ثلاثة أشياء قبل إرساله:",checks:[{item:"الجهة: عمادة شؤون الطلاب",ok:true},{item:"القناة: الشاشات",ok:true},{item:"الموضوع: معرض الأندية الطلابية",ok:true},{item:"موعد المعرض ووقته",ok:false},{item:"المكان",ok:false},{item:"الفئة المستهدفة",ok:false}],ask:"متى يبدأ المعرض وأين؟ ومن المستهدف: كل الطلاب أم طلاب السنة الأولى؟",tip:"اقتراح: أضف البوابة الداخلية ليصل الإعلان إلى الموظفين أيضًا."},
+"كيف أتابع حالة طلبي؟":{kind:"question",reply:"من «الطلبات» في القائمة الجانبية. لكل طلب حالة واضحة: وارد، ثم قيد التحرير، ثم بانتظار اعتمادك، ثم مجدول. وكل تحديث يصلك إشعاره بالبريد، وتردّ عليه من محادثة الطلب نفسه.",checks:[],ask:"",tip:""},
+"متى يُنشر طلبي بعد إرساله؟":{kind:"question",reply:"المستهدف في التجربة أن تُنشر الرسالة خلال يوم عمل واحد من اكتمال الطلب واعتماد جهتك للصيغ. والطلب المكتمل من أول مرة أسرع، لذلك أفحصه قبل إرساله. والعاجل يُعلَّم «عاجل» في النموذج.",checks:[],ask:"",tip:""}};
+const hist=[];let actl=null;
+function bu(t){const d=document.createElement("div");d.className="bq u";d.textContent=t;$("alog").append(d);hist.push(["المستخدم",t]);$("alog").scrollTop=$("alog").scrollHeight}
+function ba(r,ex){const d=document.createElement("div");d.className="bq a";const w=document.createElement("div");w.className="who";w.innerHTML='<svg class="ico" aria-hidden="true"><use href="#i-ai"/></svg>';w.append(ex?"مساعد الطلب · مثال":"مساعد الطلب");d.append(w);
+ const p=document.createElement("div");p.textContent=S(r.reply);d.append(p);
+ const ch=A(r.checks).slice(0,8);if(ch.length){const ul=document.createElement("ul");ch.forEach(c=>{const li=document.createElement("li");const ok=c&&c.ok===true;li.className=ok?"y":"n";const b=document.createElement("b");b.textContent=ok?"✓":"✗";b.setAttribute("aria-label",ok?"مكتمل":"ناقص");li.append(b,S(c&&c.item));ul.append(li)});d.append(ul)}
+ if(S(r.ask)){const q=document.createElement("div");q.className="ask";q.textContent=S(r.ask);d.append(q)}
+ if(S(r.tip)){const t=document.createElement("div");t.className="tip";t.textContent=S(r.tip);d.append(t)}
+ $("alog").append(d);hist.push(["المساعد",[S(r.reply),S(r.ask)].filter(Boolean).join(" ")]);$("alog").scrollTop=$("alog").scrollHeight}
+const first="نبغى إعلان عن معرض الأندية الطلابية على الشاشات";bu(first);ba(AEX[first],true);
+function aprompt(){const tr=hist.slice(-6).map(([w,t])=>w+": "+t).join("\n");return `أنت «مساعد الطلب» في منصة مُلم لإدارة محتوى الاتصال المؤسسي الداخلي في جامعة. المستخدم موظف في «عمادة شؤون الطلاب» وهذا معروف من حسابه. مهمتك:
+1) إذا كانت آخر رسالة طلب محتوى (إعلان، تذكير، فعالية، خدمة) أو إكمالًا لطلب سابق: افحص اكتمال الطلب من كل ما قاله المستخدم في المحادثة. العناصر: الجهة، والقناة (الشاشات أو البوابة الداخلية أو كلتاهما)، والموضوع، والموعد والوقت، والمكان، والفئة المستهدفة، والرابط إن كان في الطلب إجراء. اجعل ok صحيحة فقط لما ذكره صراحة، ولا تخترع أي معلومة. اجمع ما ينقص في سؤال واحد في ask. وإن اكتمل الطلب فقل في reply إنه جاهز للإرسال إلى الفريق.
+2) إذا كان سؤالًا عن الاستخدام: أجب في reply من دليل المنصة أدناه فقط، في جملتين أو ثلاث. وإن لم يكن الجواب في الدليل فقل: سأحوّل سؤالك إلى الفريق في محادثة الطلب.
+3) غير ذلك: اعتذر بلطف في جملة، واذكر ما تستطيع المساعدة فيه.
+
+دليل المنصة:
+- يُرسل الطلب من «+ طلب جديد»، وتُتابع حالته من «الطلبات»: وارد، ثم قيد التحرير، ثم بانتظار الاعتماد، ثم مجدول، ثم منشور.
+- لكل طلب «محادثة الطلب» فيها النقاش والتعديلات، ويصل إشعار كل رد بالبريد. ولا يُعتمد طلب أو تعديل خارج المنصة.
+- القنوات في التجربة: الشاشات الرقمية (أفقية 16:9 وعمودية 9:16) والبوابة الداخلية للموظفين. والبريد الإلكتروني قناة مؤجلة.
+- المستهدف: النشر خلال يوم عمل واحد من اكتمال الطلب واعتماد الجهة للصيغ.
+- يكتب المحرر الأصل، ويقترح الذكاء الاصطناعي صيغ القنوات، وتعتمدها الجهة. عنوان الشاشة 12 كلمة على الأكثر، وملخص البوابة 40 كلمة.
+- الطلب العاجل يُعلَّم «عاجل» في النموذج.
+- «ذاكرة المحتوى» تحفظ كل رسالة معتمدة بصيغها، ويُبحث فيها بالجهة والمحور والسنة، ويمكن طلب إعادة استخدام رسالة سابقة مع تحديث تواريخها.
+- لا بيانات شخصية على الشاشات العامة، والصور بموافقة أصحابها.
+
+اكتب بالعربية الفصحى السهلة، بنبرة مؤسسية ودودة، بلا مقدمات. أجب بكائن JSON واحد فقط:
+{"kind":"request","reply":"","checks":[{"item":"","ok":true}],"ask":"","tip":""}
+- kind واحدة من: request أو question أو other.
+- في question وother تكون checks قائمة فارغة وask نصًا فارغًا.
+- tip اقتراح واحد قصير اختياري، مثل إضافة قناة، أو نص فارغ.
+
+المحادثة حتى الآن:
+${tr}`}
+async function askNow(t){
+ t=S(t).slice(0,1200);if(!t)return;
+ if(!sample){bu(t);if(AEX[t])ba(AEX[t],true);else{$("ast").className="ast";$("ast").textContent="الكتابة الحرة تعمل عند فتح الصفحة من رابطها في Claude. جرّب الأزرار للأمثلة الجاهزة."}return}
+ bu(t);$("aq").value="";$("ask").disabled=true;$("ast").className="ast";$("ast").textContent="يفحص المساعد…";actl=new AbortController();
+ try{const d=await sample.json(aprompt(),{modelTier:"quick",signal:actl.signal});if(!d||typeof d!=="object"||!S(d.reply))throw{code:"invalid_json"};ba(d,false);$("ast").textContent="المساعد يقترح ولا يعتمد."}
+ catch(e){const c=e&&e.code;$("ast").className="ast err";$("ast").textContent=MSG[c]||"تعذّر الاتصال الآن. جرّب مرة أخرى بعد قليل.";if(HIDE.includes(c)){sample=null}}
+ finally{$("ask").disabled=!sample}}
+$("ask").addEventListener("click",()=>askNow($("aq").value));
+$("aq").addEventListener("keydown",e=>{if(e.key==="Enter"&&!e.shiftKey&&!e.isComposing){e.preventDefault();if(!$("ask").disabled)askNow($("aq").value)}});
+document.querySelectorAll("#aqk button").forEach(b=>b.addEventListener("click",()=>askNow(b.dataset.q)));
 }
 </script>
 <script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
